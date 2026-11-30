@@ -5,7 +5,7 @@ pubDate: 2026-11-30
 lang: "es"
 slug: "convertir-foto-de-mascota-en-obra-de-arte"
 tags: ["retratos de mascotas", "regalos", "inspiración"]
-cover: "/img/cuadros-mascotas/01.jpg?tr=w-1200,f-auto,q-80"
+cover: "/img/cuadros-mascotas/02.jpg?tr=w-1200,f-auto,q-80"
 ---
 
 Las fotografías nos ayudan a conservar recuerdos especiales, pero a veces una imagen merece convertirse en algo más.
@@ -22,6 +22,17 @@ Cada mascota tiene una expresión, una mirada y características que la hacen ú
 
 Un retrato personalizado busca resaltar esos detalles para crear una obra que represente su esencia y personalidad.
 
+<div class="photo-pair">
+  <figure class="photo-card">
+    <img src="/img/cuadros-mascotas/02.jpg?tr=w-1200,f-auto,q-80" srcset="/img/cuadros-mascotas/02.jpg?tr=w-360,f-auto,q-80 360w, /img/cuadros-mascotas/02.jpg?tr=w-560,f-auto,q-80 560w, /img/cuadros-mascotas/02.jpg?tr=w-720,f-auto,q-80 720w, /img/cuadros-mascotas/02.jpg?tr=w-1200,f-auto,q-80 1200w" sizes="(max-width: 760px) 46vw, 352px" alt="Retrato en acrílico de Cony, un cocker spaniel con gorra, sobre fondo naranja, colgado en una pared" width="1200" height="1600" loading="lazy" decoding="async" />
+    <figcaption>Cony, en la pared de su casa.</figcaption>
+  </figure>
+  <figure class="photo-card">
+    <img src="/img/cuadros-mascotas/11.jpg?tr=w-1200,f-auto,q-80" srcset="/img/cuadros-mascotas/11.jpg?tr=w-360,f-auto,q-80 360w, /img/cuadros-mascotas/11.jpg?tr=w-560,f-auto,q-80 560w, /img/cuadros-mascotas/11.jpg?tr=w-720,f-auto,q-80 720w, /img/cuadros-mascotas/11.jpg?tr=w-1200,f-auto,q-80 1200w" sizes="(max-width: 760px) 46vw, 352px" alt="Lienzo con la gata Princesa y el perro Coco pintados en acrílico, junto a las fotos reales de cada uno" width="1200" height="1600" loading="lazy" decoding="async" />
+    <figcaption>Princesa y Coco, junto a sus fotos.</figcaption>
+  </figure>
+</div>
+
 ## 3. Es una pieza única
 
 No existen dos retratos exactamente iguales.
@@ -34,11 +45,33 @@ Los regalos personalizados suelen tener un significado especial porque demuestra
 
 Por eso, un retrato de mascota puede ser una excelente opción para cumpleaños, aniversarios, Navidad o cualquier ocasión importante.
 
+<div class="photo-pair">
+  <figure class="photo-card">
+    <img src="/img/cuadros-mascotas/10.jpg?tr=w-1200,f-auto,q-80" srcset="/img/cuadros-mascotas/10.jpg?tr=w-360,f-auto,q-80 360w, /img/cuadros-mascotas/10.jpg?tr=w-560,f-auto,q-80 560w, /img/cuadros-mascotas/10.jpg?tr=w-720,f-auto,q-80 720w, /img/cuadros-mascotas/10.jpg?tr=w-1200,f-auto,q-80 1200w" sizes="(max-width: 760px) 46vw, 352px" alt="Lienzo con tres perros pintados en acrílico, cada uno con su nombre, junto a las fotos de los perros" width="1200" height="1600" loading="lazy" decoding="async" />
+    <figcaption>Tres perros, tres nombres, un solo lienzo.</figcaption>
+  </figure>
+  <figure class="photo-card">
+    <img src="/img/bases-acrilicas/04.jpg?tr=w-1200,f-auto,q-80" srcset="/img/bases-acrilicas/04.jpg?tr=w-360,f-auto,q-80 360w, /img/bases-acrilicas/04.jpg?tr=w-560,f-auto,q-80 560w, /img/bases-acrilicas/04.jpg?tr=w-720,f-auto,q-80 720w, /img/bases-acrilicas/04.jpg?tr=w-1200,f-auto,q-80 1200w" sizes="(max-width: 760px) 46vw, 352px" alt="Base acrílica con dos retratos de Fiorella, una perrita negra, y su nombre en la madera" width="1200" height="1600" loading="lazy" decoding="async" />
+    <figcaption>La base de Fiorella, con su nombre.</figcaption>
+  </figure>
+</div>
+
 ## 5. Es una forma de rendir homenaje a un compañero especial
 
 Muchas personas deciden encargar un retrato para recordar a una mascota que ya no está físicamente con ellas.
 
 En estos casos, la obra se convierte en un homenaje lleno de significado y en una forma de mantener vivo un recuerdo muy querido. Si es tu caso, te cuento cómo lo trabajo en [retrato de mascota fallecida](/retrato-mascota-fallecida/).
+
+<div class="photo-pair">
+  <figure class="photo-card">
+    <img src="/img/cuadros-mascotas/08.jpg?tr=w-1200,f-auto,q-80" srcset="/img/cuadros-mascotas/08.jpg?tr=w-360,f-auto,q-80 360w, /img/cuadros-mascotas/08.jpg?tr=w-560,f-auto,q-80 560w, /img/cuadros-mascotas/08.jpg?tr=w-720,f-auto,q-80 720w, /img/cuadros-mascotas/08.jpg?tr=w-1200,f-auto,q-80 1200w" sizes="(max-width: 760px) 46vw, 352px" alt="Retrato en acrílico de un gato negro con aureola dorada, pintado sobre un corazón rosado" width="1200" height="1600" loading="lazy" decoding="async" />
+    <figcaption>Un gato negro, con su aureola.</figcaption>
+  </figure>
+  <figure class="photo-card">
+    <img src="/img/cuadros-mascotas/09.jpg?tr=w-1200,f-auto,q-80" srcset="/img/cuadros-mascotas/09.jpg?tr=w-360,f-auto,q-80 360w, /img/cuadros-mascotas/09.jpg?tr=w-560,f-auto,q-80 560w, /img/cuadros-mascotas/09.jpg?tr=w-720,f-auto,q-80 720w, /img/cuadros-mascotas/09.jpg?tr=w-1200,f-auto,q-80 1200w" sizes="(max-width: 760px) 46vw, 352px" alt="Retrato en acrílico de un perrito blanco con aureola dorada, pintado sobre un corazón lila" width="1200" height="1597" loading="lazy" decoding="async" />
+    <figcaption>Un perrito blanco, sobre un corazón lila.</figcaption>
+  </figure>
+</div>
 
 ## Más que una fotografía
 
