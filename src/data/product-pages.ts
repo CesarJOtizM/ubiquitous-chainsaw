@@ -472,7 +472,7 @@ const productConfig: Record<ProductKey, ProductConfig> = {
         h1: "Magnetic mini canvas with your pet's portrait",
         metaTitle: "Magnetic mini canvas with your pet's portrait | Sac_Artx",
         metaDescription:
-          'I paint your pet on a 7.5 cm mini canvas, round or square, with a magnet. It costs {magnet}. I send a sketch before I paint, and I ship across Colombia. Shipping is cash on delivery.',
+          'I paint your pet on a 7.5 cm mini canvas, round or square, with a magnet. {magnet}, a sketch first, and shipping across Colombia.',
         lead: 'I paint your pet on a 7.5 × 7.5 cm mini canvas, round or square. A magnet on the back is for the fridge or any metal surface.',
         whatIncluded: [
           'A 7.5 × 7.5 cm mini canvas, round or square, hand-painted from a photo of your pet.',

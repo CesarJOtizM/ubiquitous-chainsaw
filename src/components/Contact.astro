@@ -610,7 +610,7 @@ const YT_URL = business.youtube;
     errorEl?.setAttribute('hidden', '');
 
     try {
-      const res = await fetch('/api/contact', {
+      const res = await fetch('/api/contact/', {
         method: 'POST',
         body: new FormData(form),
       });

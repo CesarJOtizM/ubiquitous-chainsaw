@@ -121,7 +121,7 @@ export const returnsCopy: Record<Lang, PrivacyCopy> = {
   en: {
     label: 'Returns',
     title: 'Do I accept returns?',
-    metaTitle: 'Return policy · Sac_Artx',
+    metaTitle: 'Return policy for hand-painted pet portraits · Sac_Artx',
     metaDescription:
       'I do not accept returns or refunds. I paint each piece by hand from your photo, and you approve the sketch before I start.',
     crumb: 'Returns',

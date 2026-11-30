@@ -277,8 +277,8 @@ function blogIndexMarkdown(
 ): string {
   const heading =
     lang === 'en'
-      ? 'How do you commission a pet portrait from Sac_Artx?'
-      : '¿Cómo encargar un retrato de tu mascota en Sac_Artx?';
+      ? "What guides are there for your pet's portrait?"
+      : '¿Qué guías hay para el retrato de tu mascota?';
   const intro =
     lang === 'en'
       ? 'Sara Amaya Caldas writes these guides from Sac_Artx, a studio in Colombia. Each post answers one question: which photo works, how she paints a dog, and how she paints a cat, with real catalog pieces, the sketch, the turnaround, and shipping.'
