@@ -13,6 +13,8 @@ const alternates = sitemapLinks(site);
 // https://astro.build/config
 export default defineConfig({
   site,
+  // One URL per page: Vercel 308-redirects `/catalogo` to `/catalogo/`.
+  trailingSlash: 'always',
   build: {
     // Component CSS over 4 KB was a second request that blocked the first paint.
     inlineStylesheets: 'always',
