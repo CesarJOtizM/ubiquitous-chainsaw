@@ -51,8 +51,8 @@ Por eso, un retrato de mascota puede ser una excelente opción para cumpleaños,
     <figcaption>Tres perros, tres nombres, un solo lienzo.</figcaption>
   </figure>
   <figure class="photo-card">
-    <img src="/img/bases-acrilicas/04.jpg?tr=w-1200,f-auto,q-80" srcset="/img/bases-acrilicas/04.jpg?tr=w-360,f-auto,q-80 360w, /img/bases-acrilicas/04.jpg?tr=w-560,f-auto,q-80 560w, /img/bases-acrilicas/04.jpg?tr=w-720,f-auto,q-80 720w, /img/bases-acrilicas/04.jpg?tr=w-1200,f-auto,q-80 1200w" sizes="(max-width: 760px) 46vw, 352px" alt="Base acrílica con dos retratos de Fiorella, una perrita negra, y su nombre en la madera" width="1200" height="1600" loading="lazy" decoding="async" />
-    <figcaption>La base de Fiorella, con su nombre.</figcaption>
+    <img src="/img/bases-acrilicas/04.jpg?tr=w-1200,f-auto,q-80" srcset="/img/bases-acrilicas/04.jpg?tr=w-360,f-auto,q-80 360w, /img/bases-acrilicas/04.jpg?tr=w-560,f-auto,q-80 560w, /img/bases-acrilicas/04.jpg?tr=w-720,f-auto,q-80 720w, /img/bases-acrilicas/04.jpg?tr=w-1200,f-auto,q-80 1200w" sizes="(max-width: 760px) 46vw, 352px" alt="Base acrílica con dos retratos de Fionita, una perrita negra, y su nombre en la madera" width="1200" height="1600" loading="lazy" decoding="async" />
+    <figcaption>La base de Fionita, con su nombre.</figcaption>
   </figure>
 </div>
 
