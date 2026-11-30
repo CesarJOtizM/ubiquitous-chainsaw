@@ -140,8 +140,8 @@ export const ui = {
     'services.s3.time': '15–20 días desde el primer abono',
     'services.s3.waMsg': '%C2%A1Hola!%20Quiero%20encargar%20una%20funda%20de%20celular%20personalizada',
     // catalog
-    'catalog.metaTitle': 'Catálogo de retratos, minilienzos, bases y fundas · Sac_Artx',
-    'catalog.metaDescription': 'Catálogo de Sac_Artx: retratos, minilienzos magnéticos, bases acrílicas y fundas. Mira piezas reales y encarga la tuya por WhatsApp. Envíos a Colombia.',
+    'catalog.metaTitle': 'Catálogo de cuadros de mascotas pintados a mano · Sac_Artx',
+    'catalog.metaDescription': 'Catálogo de Sac_Artx: retratos, minilienzos magnéticos, bases acrílicas y fundas. Mira piezas reales y encarga la tuya por WhatsApp. Envíos a toda Colombia.',
     'catalog.crumbHome': 'Inicio',
     'catalog.label': 'Piezas reales',
     'catalog.title': 'Catálogo',
@@ -285,7 +285,7 @@ export const ui = {
     'faq.a12': 'Pintamos cualquier animal que importe en tu vida. Lo más común son perros y gatos, pero también hacemos retratos de conejos, caballos, palomas y otras mascotas o animales. Si tienes la foto, podemos pintarlo.',
 
     // prices page
-    'prices.metaTitle': 'Precios de retratos de mascotas en acrílico · Sac_Artx',
+    'prices.metaTitle': 'Precios: retratos de mascotas desde {canvas-12x18} · Sac_Artx',
     'prices.metaDescription': 'Precios de Sac_Artx: retratos desde {canvas-12x18}, bases desde {base-10x15} y fundas desde {case-flowers}. Anticipo 50%. Plazo 15–20 días hábiles. Envío contra entrega.',
     'prices.crumbHome': 'Inicio',
     'prices.crumb': 'Precios',
@@ -542,7 +542,7 @@ export const ui = {
     'services.s3.time': '15–20 days from the first payment',
     'services.s3.waMsg': 'Hello!%20I\'d%20like%20to%20order%20a%20custom%20phone%20case',
     // catalog
-    'catalog.metaTitle': 'Catalog: portraits, mini canvases, bases, cases · Sac_Artx',
+    'catalog.metaTitle': 'Catalog of hand-painted pet portraits · Sac_Artx',
     'catalog.metaDescription': 'Sac_Artx catalog: acrylic portraits, magnetic mini canvases, bases and phone cases. Order on WhatsApp, with shipping across Colombia.',
     'catalog.crumbHome': 'Home',
     'catalog.label': 'Real pieces',
@@ -687,7 +687,7 @@ export const ui = {
     'faq.a12': 'We paint any animal that matters in your life. Dogs and cats are the most common, but we also paint rabbits, horses, pigeons, and other pets or animals. If you have the photo, we can paint it.',
 
     // prices page
-    'prices.metaTitle': 'Acrylic pet portrait prices · Sac_Artx',
+    'prices.metaTitle': 'Prices: pet portraits from {canvas-12x18} · Sac_Artx',
     'prices.metaDescription': 'Sac_Artx prices: portraits from {canvas-12x18}, bases from {base-10x15} and cases from {case-flowers}. 50% deposit. 15–20 business days. Cash-on-delivery shipping.',
     'prices.crumbHome': 'Home',
     'prices.crumb': 'Prices',
