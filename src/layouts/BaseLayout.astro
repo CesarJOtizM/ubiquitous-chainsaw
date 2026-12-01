@@ -145,6 +145,28 @@ const schemaOrg = {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
 
+    <!--
+      Internal traffic: opening any page with ?interno=1 marks this browser for
+      two years and ?interno=0 clears it. Marked browsers send
+      traffic_type=internal, which the GA4 internal-traffic filter drops. It runs
+      before GTM so the first page_view already carries it.
+    -->
+    <script is:inline>
+      (function () {
+        var name = 'sacartx_traffic_type';
+        var attrs = ';path=/;domain=sacartx.art;SameSite=Lax';
+        var match = /[?&]interno=([01])/.exec(location.search);
+        if (match) {
+          document.cookie = match[1] === '1'
+            ? name + '=internal;max-age=63072000' + attrs
+            : name + '=;max-age=0' + attrs;
+        }
+        if (document.cookie.indexOf(name + '=internal') < 0) return;
+        window.dataLayer = window.dataLayer || [];
+        (function () { window.dataLayer.push(arguments); })('set', { traffic_type: 'internal' });
+      })();
+    </script>
+
     <!-- Google Tag Manager. The container fires Google tag GT-T94TPG7N. -->
     <script is:inline>
       (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
