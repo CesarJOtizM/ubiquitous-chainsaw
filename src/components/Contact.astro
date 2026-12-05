@@ -618,6 +618,16 @@ const YT_URL = business.youtube;
       if (res.ok) {
         form.reset();
         successEl?.removeAttribute('hidden');
+        // gtag-style command read by the Google tag that GTM loads, so GA4 gets
+        // generate_lead without a GTM change. No form data is sent.
+        const w = window as Window & { dataLayer?: unknown[] };
+        w.dataLayer = w.dataLayer || [];
+        const gtag = function (..._args: unknown[]) {
+          // The Google tag only reads Arguments objects, not plain arrays.
+          // eslint-disable-next-line prefer-rest-params
+          w.dataLayer!.push(arguments);
+        };
+        gtag('event', 'generate_lead', { send_to: 'G-DGVQ013LLR', form_id: 'contact' });
       } else {
         errorEl?.removeAttribute('hidden');
       }
