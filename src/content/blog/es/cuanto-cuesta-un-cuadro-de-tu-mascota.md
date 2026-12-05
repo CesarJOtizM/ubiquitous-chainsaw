@@ -36,7 +36,11 @@ La base es metacrilato con resina, con efecto vidrio, y el nombre de tu mascota 
 - Base de 10×15 cm: {base-10x15}
 - Base de 12×18 cm: {base-12x18}
 
-La funda de celular con tu mascota pintada a mano cuesta {case-pet}. El minilienzo magnético de 7,5×7,5 cm, para la nevera, cuesta {magnet}.
+La funda de celular con tu mascota pintada a mano cuesta {case-pet}.
+
+## ¿Hay una versión pequeña?
+
+Sí. Para un recuerdo especial hay un minilienzo magnético de 7,5×7,5 cm, que puedes poner en la nevera o en cualquier superficie metálica. Cuesta {magnet}.
 
 ## ¿Qué hace subir el precio de un cuadro de mascota?
 
