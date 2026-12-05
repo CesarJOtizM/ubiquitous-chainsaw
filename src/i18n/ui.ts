@@ -403,7 +403,7 @@ export const ui = {
     'meta.title': 'Retratos de mascotas en acrílico por encargo · Sac_Artx',
     'meta.description': 'Pintamos retratos de mascotas en acrílico sobre lienzo o base acrílica, paisajes y fundas personalizadas. Por encargo, desde una foto. Envíos a todo Colombia.',
     // Home-specific meta (keyword-first + locality, grounded in Google autocomplete: "desde foto", "personalizado", "Colombia")
-    'home.metaTitle': 'Cuadros, bases y fundas pintadas a mano · Sac_Artx',
+    'home.metaTitle': 'Cuadros de mascotas pintados a mano, bases y fundas · Sac_Artx',
     'home.metaDescription': 'Retratos de mascotas pintados a mano en acrílico, desde tu foto. Cuadros, bases acrílicas y fundas personalizadas por encargo, con envío a todo Colombia.',
     'meta.ogLocale': 'es_CO',
     'schema.description': 'Sac_Artx es un estudio en Colombia, especializado en retratos personalizados de mascotas pintados a mano en acrílico. También hace paisajes y fundas personalizadas. Envía pedidos a Bogotá, Medellín, Cali, Barranquilla y el resto del país.',

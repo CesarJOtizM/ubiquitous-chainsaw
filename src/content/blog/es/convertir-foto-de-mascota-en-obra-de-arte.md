@@ -60,7 +60,7 @@ Por eso, un retrato de mascota puede ser una excelente opción para cumpleaños,
 
 Muchas personas deciden encargar un retrato para recordar a una mascota que ya no está físicamente con ellas.
 
-En estos casos, la obra se convierte en un homenaje lleno de significado y en una forma de mantener vivo un recuerdo muy querido. Si es tu caso, te cuento cómo lo trabajo en [retrato de mascota fallecida](/retrato-mascota-fallecida/).
+En estos casos, la obra se convierte en un homenaje lleno de significado y en una forma de mantener vivo un recuerdo muy querido. Si es tu caso, te cuento cómo lo trabajo en [cuadros para mascotas fallecidas](/retrato-mascota-fallecida/).
 
 <div class="photo-pair">
   <figure class="photo-card">
@@ -85,4 +85,4 @@ En Sac_Artx realizo retratos de mascotas completamente pintados a mano sobre cua
 
 Cada obra se crea con dedicación para capturar los detalles y la personalidad que hacen única a cada mascota.
 
-Antes de enviarme la foto, revisa [qué foto necesito para pintar a tu mascota](/blog/como-elegir-la-mejor-foto-mascota/). Los formatos están en [retratos de mascotas](/retratos-de-mascotas/) y los valores en [precios](/precios/).
+Antes de enviarme la foto, revisa [qué foto necesito para pintar a tu mascota](/blog/como-elegir-la-mejor-foto-mascota/). Los formatos están en [cuadros y retratos de mascotas](/retratos-de-mascotas/) y los valores en [precios](/precios/).

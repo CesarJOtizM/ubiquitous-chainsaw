@@ -135,4 +135,4 @@ El proceso es sencillo y con comunicación constante:
 - Pintamos tu pieza a mano en acrílico sobre lienzo o base.
 - Enviamos con embalaje seguro y seguimiento a todo Colombia.
 
-Cada retrato es único y se pinta por encargo desde tu foto. Puedes ver tamaños y precios en nuestra [página de precios](/precios/), conocer más en la guía de [retratos de mascotas](/retratos-de-mascotas/), o mirar ejemplos reales de [cuadros en acrílico](/producto/cuadros-en-acrilico/).
+Cada retrato es único y se pinta por encargo desde tu foto. Puedes ver tamaños y precios en nuestra [página de precios](/precios/), conocer más en la guía de [cuadros de mascotas personalizados](/retratos-de-mascotas/), o mirar ejemplos reales de [cuadros en acrílico](/producto/cuadros-en-acrilico/).
