@@ -52,4 +52,4 @@ El precio es el mismo que el de un perro, porque la pieza es el lienzo, la base 
 - Base 12×18 cm: {base-12x18}, con llavero corazón
 - Funda de celular con el gato: {case-pet}
 
-El plazo es de 15 a 20 días hábiles desde que apruebas el boceto. Pagas el 50% para empezar y el 50% al terminar. Me escribes al +57 301 658 4401 con la foto y el tamaño. La página del servicio es [retratos de gatos](/retratos-gatos/). El equivalente para perros, con otras fotos, está en [cómo pinto el retrato de tu perro](/blog/como-pinto-el-retrato-de-tu-perro/).
+El plazo es de 15 a 20 días hábiles desde que apruebas el boceto. Pagas el 50% para empezar y el 50% al terminar. Me escribes al +57 301 658 4401 con la foto y el tamaño. La página del servicio es [cuadros de gatos personalizados](/retratos-gatos/). El equivalente para perros, con otras fotos, está en [cómo pinto el retrato de tu perro](/blog/como-pinto-el-retrato-de-tu-perro/).

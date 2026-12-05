@@ -54,4 +54,4 @@ Precios de 1 perro, en pesos colombianos. Una mascota adicional en el cuadro sum
 
 El plazo es de 15 a 20 días hábiles y corre cuando apruebas el boceto. Te mando el boceto por WhatsApp en menos de 48 horas y los cambios de ese boceto no se cobran. Pagas el 50% para empezar y el 50% al terminar. El envío lo pagas a la transportadora cuando llega a tu casa.
 
-Para encargarlo, me escribes al +57 301 658 4401 con la foto y el tamaño. La página del servicio es [retratos de perros](/retratos-perros/). Si el tuyo es un gato, el proceso y las fotos están en [cómo pinto el retrato de tu gato](/blog/como-pinto-el-retrato-de-tu-gato/).
+Para encargarlo, me escribes al +57 301 658 4401 con la foto y el tamaño. La página del servicio es [cuadros de perros personalizados](/retratos-perros/). Si el tuyo es un gato, el proceso y las fotos están en [cómo pinto el retrato de tu gato](/blog/como-pinto-el-retrato-de-tu-gato/).

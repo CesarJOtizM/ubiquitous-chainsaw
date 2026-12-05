@@ -81,11 +81,11 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
     related: ['dogs', 'cats', 'memorial'],
     content: {
       es: {
-        linkLabel: 'Retratos de mascotas',
-        h1: 'Pinto retratos de mascotas a mano en acrílico, desde tu foto',
-        metaTitle: 'Retratos de mascotas personalizados desde tu foto | Sac_Artx',
+        linkLabel: 'Cuadros de mascotas',
+        h1: 'Pinto cuadros y retratos de mascotas personalizados, a mano y desde tu foto',
+        metaTitle: 'Cuadros de mascotas personalizados desde {canvas-12x18} | Sac_Artx',
         metaDescription:
-          'Pinto tu mascota a mano en acrílico, desde tu foto: perro, gato u otra. Un boceto antes de pintar y envío a toda Colombia.',
+          'Cuadros de tu mascota pintados a mano en acrílico desde tu foto: perro, gato u otra. Boceto antes de pintar y envío a Bogotá, Medellín, Cali y toda Colombia.',
         lead: 'Me mandas la foto y pinto a tu mascota a mano en acrílico. Perro, gato, loro, conejo, caballo, hámster, paloma o la que sea: la pinto desde tu foto.',
         whatItIs:
           'La pinto sobre lienzo o sobre base de acrílico (metacrilato). Me escribes por WhatsApp con la foto y, antes de pintar, te mando un boceto. Los cambios del boceto no se cobran.',
@@ -118,6 +118,13 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
             links: [
               { href: '/blog/como-pinto-el-retrato-de-tu-perro/', label: 'Cómo pinto un retrato de perro' },
               { href: '/blog/como-pinto-el-retrato-de-tu-gato/', label: 'Cómo pinto un retrato de gato' },
+            ],
+          },
+          {
+            heading: '¿Envías cuadros de mascotas personalizados a toda Colombia?',
+            paragraphs: [
+              'Sí. Todo el encargo se hace por WhatsApp, así que no importa en qué ciudad vivas: Bogotá, Medellín, Cali, Barranquilla, Bucaramanga, Cartagena, Pereira o un municipio pequeño. Me mandas la foto, apruebas el boceto y te envío el cuadro terminado.',
+              'Lo despacho con transportadoras aliadas, con embalaje seguro y número de seguimiento. El envío va contra entrega: lo pagas a la transportadora cuando llega a tu casa, y el valor depende de la ciudad.',
             ],
           },
         ],
@@ -173,11 +180,11 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
     related: ['cats', 'pets', 'memorial'],
     content: {
       es: {
-        linkLabel: 'Retratos de perros',
-        h1: 'Retratos de perros pintados a mano en acrílico en Colombia',
-        metaTitle: 'Retratos de perros personalizados desde foto | Sac_Artx',
+        linkLabel: 'Cuadros de perros',
+        h1: 'Cuadros de perros personalizados, pintados a mano en acrílico',
+        metaTitle: 'Cuadros de perros personalizados desde {canvas-12x18} | Sac_Artx',
         metaDescription:
-          'Retrato de tu perro pintado a mano en acrílico desde una foto. Cualquier raza, boceto previo sin costo y envío a toda Colombia.',
+          'Cuadro de tu perro pintado a mano en acrílico desde una foto. Cualquier raza, boceto sin costo y envío a Bogotá, Medellín, Cali y toda Colombia.',
         lead: 'Me mandas la foto de tu perro y lo pinto a mano en acrílico. Sirve cualquier raza o mestizo, un solo perro o varios en la misma pieza, con envío a toda Colombia.',
         whatItIs:
           'Lo pinto sobre lienzo o sobre base de acrílico (metacrilato). En la base, el nombre va en la madera. Antes de pintar te mando un boceto por WhatsApp y los cambios de ese boceto no se cobran.',
@@ -212,6 +219,13 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
             heading: '¿Se puede pintar a un perro que ya no está?',
             paragraphs: [
               'Sí. Uso las fotos que todavía guardas, aunque no sean recientes. En la base de Fionita uno de los dos perros lleva alas de ángel y el nombre queda en la madera. El proceso es el mismo que cuando tu perro sigue en casa: foto, boceto y después la pintura.',
+            ],
+          },
+          {
+            heading: '¿Puedo encargar el cuadro de mi perro desde Medellín, Cali o Barranquilla?',
+            paragraphs: [
+              'Sí, desde cualquier ciudad o municipio de Colombia. No necesitas venir a ningún lado: la foto, el boceto y los ajustes van por WhatsApp. Cuando el cuadro de tu perro está listo, te mando una foto y lo despacho con una transportadora aliada, con embalaje seguro y número de seguimiento.',
+              'El envío va contra entrega y lo pagas cuando llega a tu casa. El valor cambia según la ciudad.',
             ],
           },
         ],
@@ -269,11 +283,11 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
     related: ['dogs', 'pets', 'memorial'],
     content: {
       es: {
-        linkLabel: 'Retratos de gatos',
-        h1: 'Retratos de gatos pintados a mano en acrílico en Colombia',
-        metaTitle: 'Retratos de gatos personalizados desde foto | Sac_Artx',
+        linkLabel: 'Cuadros de gatos',
+        h1: 'Cuadros de gatos personalizados, pintados a mano en acrílico',
+        metaTitle: 'Cuadros de gatos personalizados desde {canvas-12x18} | Sac_Artx',
         metaDescription:
-          'Retrato de tu gato pintado a mano en acrílico desde una foto. Cualquier raza, boceto previo sin costo y envío a toda Colombia.',
+          'Cuadro de tu gato pintado a mano en acrílico desde una foto. Cualquier raza, boceto sin costo y envío a Bogotá, Medellín, Cali y toda Colombia.',
         lead: 'Me mandas la foto de tu gato y lo pinto a mano en acrílico. Sirve pelo corto o largo: los ojos, los bigotes y las manchas salen de tu foto, no de una raza genérica.',
         whatItIs:
           'Lo pinto sobre lienzo o sobre base de acrílico (metacrilato). En la base de Amelia, gata tricolor, el retrato va sobre un corazón azul y el nombre queda en la madera. Antes de pintar te mando un boceto por WhatsApp.',
@@ -308,6 +322,13 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
             heading: '¿Se puede pintar a un gato que ya no está?',
             paragraphs: [
               'Sí, con las fotos que todavía guardas, aunque no sean recientes. El proceso no cambia: boceto por WhatsApp antes de pintar y envío a toda Colombia. Si quieres el nombre en la pieza, la base lo lleva en la madera, como en la de Amelia.',
+            ],
+          },
+          {
+            heading: '¿Llega el cuadro de mi gato a cualquier ciudad de Colombia?',
+            paragraphs: [
+              'Sí. Pinto por encargo y envío a Bogotá, Medellín, Cali, Barranquilla y al resto del país, también a municipios. La foto y el boceto van por WhatsApp, así que no hace falta que estemos en la misma ciudad.',
+              'El cuadro viaja con embalaje seguro y número de seguimiento, por transportadoras aliadas. El envío es contra entrega: lo pagas cuando llega, según la ciudad.',
             ],
           },
         ],
@@ -365,11 +386,11 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
     related: ['pets', 'how', 'dogs'],
     content: {
       es: {
-        linkLabel: 'Retrato de mascota fallecida',
-        h1: 'Retrato de mascota fallecida: lo pinto a mano, desde las fotos que guardas',
-        metaTitle: 'Retrato de mascota fallecida en acrílico · Sac_Artx',
+        linkLabel: 'Cuadros para mascotas fallecidas',
+        h1: 'Cuadro para tu mascota fallecida: lo pinto a mano, desde las fotos que guardas',
+        metaTitle: 'Cuadros para mascotas fallecidas, pintados a mano · Sac_Artx',
         metaDescription:
-          'Pinto el retrato de tu mascota que ya no está, en acrílico, desde las fotos que todavía guardas. Te mando un boceto antes de pintar y envío a toda Colombia.',
+          'Pinto el cuadro de tu mascota que ya no está, en acrílico, desde las fotos que todavía guardas. Boceto antes de pintar y envío a toda Colombia.',
         lead: 'Si ya no está contigo, la pinto con las fotos que todavía guardas. Me escribes por WhatsApp, te mando un boceto antes de pintar y te envío el cuadro a toda Colombia.',
         whatItIs:
           'Lo pinto sobre lienzo o sobre base de acrílico (metacrilato). Sirve la foto que tengas, aunque no sea reciente. Si la luz es mala o tienes varias tomas, puedo mejorar la iluminación o unirlas antes de pintar.',
@@ -387,6 +408,13 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
             heading: '¿Sirve una foto vieja o incompleta de la mascota que ya no está?',
             paragraphs: [
               'Sí. Uso la foto que guardas, aunque no sea reciente. Si la luz es mala, la corrijo. Si tienes varias tomas, las uno para ver la cara completa antes de pintar. En la base de Fionita, uno de los dos perros negros lleva alas de ángel y el nombre queda en la madera. El boceto llega por WhatsApp y los cambios de ese boceto no se cobran.',
+            ],
+          },
+          {
+            heading: '¿Puedo encargar el cuadro de mi mascota fallecida si vivo fuera de Bogotá?',
+            paragraphs: [
+              'Sí. Todo se hace por WhatsApp, a tu ritmo: me mandas las fotos que guardas, revisamos juntos el boceto y, cuando el cuadro está listo, te mando una foto antes de enviarlo. Llega a cualquier ciudad o municipio de Colombia.',
+              'Lo envío con embalaje seguro y número de seguimiento, por transportadoras aliadas. El envío va contra entrega y su valor depende de la ciudad.',
             ],
           },
         ],
