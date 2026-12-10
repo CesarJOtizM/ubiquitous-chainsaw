@@ -3,6 +3,25 @@
   "buildCommand": "env -u npm_config_cache_dir npm run build",
   "headers": [
     {
+      "source": "/.well-known/ai-catalog.json",
+      "headers": [
+        { "key": "Content-Type", "value": "application/json" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [{ "key": "Link", "value": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </info/inicio.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap-index.xml>; rel=\"sitemap\"; type=\"application/xml\"" }]
+    },
+    {
+      "source": "/en",
+      "headers": [{ "key": "Link", "value": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </info/home.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap-index.xml>; rel=\"sitemap\"; type=\"application/xml\"" }]
+    },
+    {
+      "source": "/en/",
+      "headers": [{ "key": "Link", "value": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </info/home.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap-index.xml>; rel=\"sitemap\"; type=\"application/xml\"" }]
+    },
+    {
       "source": "/info/precios.md",
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
     },
