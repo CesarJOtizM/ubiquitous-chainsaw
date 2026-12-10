@@ -1,0 +1,45 @@
+# Feature: Agent readiness to 100 — sacartx.art
+
+isitagentready.com scores 12 checks; sacartx.art passes 8/12 (67) after PR #19.
+This feature closes the 4 remaining scored checks without publishing false metadata.
+Branch `feat/agent-readiness-100`. Validate with `POST https://isitagentready.com/api/scan`.
+
+## Specs
+
+- S1 (markdownNegotiation) — "Return HTML responses as markdown when agents request it":
+  "requests with Accept: text/markdown return a markdown version of your HTML response while
+  HTML stays the default for browsers. Confirm the response uses Content-Type: text/markdown
+  (and x-markdown-tokens if available)." Decision: no runtime middleware; a post-build step
+  inserts header-conditioned routes before the filesystem in `.vercel/output/config.json`,
+  mapping each HTML page to its existing `/info/<slug>.md`, with `Vary: Accept`.
+- S2 (apiCatalog) — "Create /.well-known/api-catalog returning application/linkset+json with a
+  "linkset" array. Each entry should include an "anchor" URL for the API and link relations for
+  service-desc (OpenAPI spec), service-doc (documentation), and status (health endpoint)."
+  Decision: describe only the existing public product feeds (`/feeds/*`) with an OpenAPI
+  document; `/api/contact` is not published.
+- S3 (mcpServerCard) — "Serve an MCP Server Card (SEP-1649) at /.well-known/mcp/server-card.json
+  with serverInfo (name, version), transport endpoint, and capabilities." Decision: build a real
+  read-only MCP server (Streamable HTTP, stateless) exposing catalog, prices, FAQ and how to order.
+- S4 (dnsAid) — "Publish DNS for AI Discovery (DNS-AID) records under your domain, for example
+  _index._agents.example.com or _a2a._agents.example.com, using ServiceMode SVCB/HTTPS records
+  with alpn and endpoint parameters. Sign the public discovery zone with DNSSEC so validating
+  resolvers return authenticated data." Constraint: DNS is on Vercel DNS (no DNSSEC); requires the
+  owner to move DNS to a provider with SVCB + DNSSEC (Cloudflare). Depends on S3.
+
+## Tasks
+
+- T1 — S1 — inline — commit: pending
+- T2 — S2 — inline — commit: pending
+- T3 — S3 — inline — commit: pending
+- T4 — S4 — owner action (DNS migration) + records prepared by agent — commit: n/a
+
+## Log
+
+- L1 (user, verbatim): "genial subimos a 67 podemo revisar de nuevo y ver que mas podemos mejorar
+  [...pasted isitagentready recommendations: DNS-AID, Markdown negotiation, API Catalog, MCP Server
+  Card, x402, MPP, UCP, ACP...] hagmos un plnma con todas para estar mas cerca del 100"
+- L2 (user decision): selected all four: 1. Markdown negotiation (post-build), 2. API Catalog con
+  los feeds, 3. Servidor MCP de solo lectura + card, 4. DNS-AID (migrar DNS a Cloudflare).
+- L3 (evidence): scan 2026-12-10 — pass: robotsTxt, sitemap, linkHeaders, robotsTxtAiRules,
+  contentSignals, agentSkills, webMcp, ard; fail scored: dnsAid, markdownNegotiation, apiCatalog,
+  mcpServerCard. NS = ns1/ns2.vercel-dns.com, no DS record.
