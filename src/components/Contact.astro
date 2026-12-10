@@ -602,9 +602,30 @@ const YT_URL = business.youtube;
   const successEl = document.getElementById('cf-success');
   const errorEl = document.getElementById('cf-error');
 
-  form?.addEventListener('submit', async (e) => {
-    e.preventDefault();
+  // WebMCP declarative tools: when an agent submits the form, the submit
+  // event carries agentInvoked and respondWith(), which hands the agent the
+  // outcome of the request. Browsers without WebMCP leave both undefined.
+  type AgentSubmitEvent = SubmitEvent & {
+    agentInvoked?: boolean;
+    respondWith?: (result: Promise<string>) => void;
+  };
 
+  const AGENT_SENT =
+    'Quote request sent. Sac_Artx will reply by email within 24 to 48 hours.';
+  const AGENT_FAILED =
+    'The quote request could not be sent. Check the name, email and request type, then try again.';
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const outcome = sendQuote(form);
+    const agentEvent = e as AgentSubmitEvent;
+    // respondWith() must be called while the event is being dispatched.
+    if (agentEvent.agentInvoked && typeof agentEvent.respondWith === 'function') {
+      agentEvent.respondWith(outcome.then((ok) => (ok ? AGENT_SENT : AGENT_FAILED)));
+    }
+  });
+
+  async function sendQuote(form: HTMLFormElement): Promise<boolean> {
     if (submitBtn) submitBtn.disabled = true;
     successEl?.setAttribute('hidden', '');
     errorEl?.setAttribute('hidden', '');
@@ -628,13 +649,15 @@ const YT_URL = business.youtube;
           w.dataLayer!.push(arguments);
         };
         gtag('event', 'generate_lead', { send_to: 'G-DGVQ013LLR', form_id: 'contact' });
-      } else {
-        errorEl?.removeAttribute('hidden');
+        return true;
       }
+      errorEl?.removeAttribute('hidden');
+      return false;
     } catch {
       errorEl?.removeAttribute('hidden');
+      return false;
     } finally {
       if (submitBtn) submitBtn.disabled = false;
     }
-  });
+  }
 </script>
