@@ -51,3 +51,10 @@ Branch `feat/agent-readiness-100`. Validate with `POST https://isitagentready.co
   apex A 64.29.17.65/216.198.79.1, wildcard A, CAA letsencrypt/pki.goog/sectigo, no MX/TXT seen.
 - L5 (slice): branch passed ~400 authored lines after T2 (448); T3 adds ~610. Deliver as one PR with
   per-task commits (T1 ecfe576, T2 8d31bd0, T3) so review can go commit by commit.
+- L6 (evidence): PR #20 merged (467187b), production deploy ok. curl on sacartx.art: Accept
+  text/markdown on /, /precios/, /en/, /blog/ → 200 text/markdown, Vary: Accept, X-Markdown-Tokens;
+  default / stays text/html with Vary: Accept; /.well-known/api-catalog → application/linkset+json +
+  ACAO *; /api/mcp/ initialize/tools/list/get_prices OK, OPTIONS 204; server card 200.
+  Scan: level 4 Agent-Integrated, 11/12 scored pass; only dnsAid fails. T1-T3 verified (S1-S3 pass).
+- L7 (T4 status): blocked on owner — move DNS from Vercel DNS to Cloudflare, enable DNSSEC, add DS at
+  Name.com, then publish _index._agents / _mcp._agents SVCB records.
