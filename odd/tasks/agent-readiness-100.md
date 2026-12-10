@@ -32,8 +32,8 @@ Branch `feat/agent-readiness-100`. Validate with `POST https://isitagentready.co
 ## Tasks
 
 - T1 — S1 — inline — commit: ecfe576 (unit tests 4/4; live routing verified at deploy)
-- T2 — S2 — worker (context backstop) — commit: pending
-- T3 — S3 — worker (context backstop) — commit: pending
+- T2 — S2 — worker (context backstop) — commit: 8d31bd0 (api-catalog tests 3/3 after build)
+- T3 — S3 — worker (context backstop) — commit: 9742c69 (MCP contract tests 15 pass/1 skip on astro dev)
 - T4 — S4 — owner action (DNS migration) + records prepared by agent — commit: n/a
 
 ## Log
@@ -49,3 +49,5 @@ Branch `feat/agent-readiness-100`. Validate with `POST https://isitagentready.co
 - L4 (evidence): all 42 static HTML pages declare <link rel="alternate" type="text/markdown">;
   T1 derives the mapping from it. vercel CLI is broken locally; registrar Name.com; DNS records:
   apex A 64.29.17.65/216.198.79.1, wildcard A, CAA letsencrypt/pki.goog/sectigo, no MX/TXT seen.
+- L5 (slice): branch passed ~400 authored lines after T2 (448); T3 adds ~610. Deliver as one PR with
+  per-task commits (T1 ecfe576, T2 8d31bd0, T3) so review can go commit by commit.
