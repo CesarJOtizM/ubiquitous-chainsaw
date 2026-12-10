@@ -121,6 +121,17 @@ export function aiCatalog() {
           'commission a hand-painted landscape',
         ],
       },
+      {
+        identifier: urn('server', 'mcp'),
+        displayName: 'Sac_Artx MCP server',
+        type: 'application/mcp-server-card+json',
+        url: abs('/.well-known/mcp/server-card.json'),
+        representativeQueries: [
+          'Sac_Artx prices in COP via MCP',
+          'list Sac_Artx products and their starting prices',
+          'how to order a custom pet portrait from Sac_Artx',
+        ],
+      },
     ],
   };
 }

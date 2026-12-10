@@ -395,7 +395,7 @@ function csvCell(value: string): string {
   return value;
 }
 
-export { FEED_KIND };
+export { FEED_KIND, FEED_COLUMNS as OPENAI_FEED_COLUMNS };
 
 /**
  * CSV for one product line, or the full catalog when kind is all.

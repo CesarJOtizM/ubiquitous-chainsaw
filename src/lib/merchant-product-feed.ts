@@ -53,6 +53,8 @@ const FEED_COLUMNS = [
 
 type FeedColumn = (typeof FEED_COLUMNS)[number];
 
+export { FEED_COLUMNS as MERCHANT_FEED_COLUMNS };
+
 interface MerchantRow {
   id: string;
   title: string;
