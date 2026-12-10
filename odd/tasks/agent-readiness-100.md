@@ -34,7 +34,7 @@ Branch `feat/agent-readiness-100`. Validate with `POST https://isitagentready.co
 - T1 — S1 — inline — commit: ecfe576 (unit tests 4/4; live routing verified at deploy)
 - T2 — S2 — worker (context backstop) — commit: 8d31bd0 (api-catalog tests 3/3 after build)
 - T3 — S3 — worker (context backstop) — commit: 9742c69 (MCP contract tests 15 pass/1 skip on astro dev)
-- T4 — S4 — owner action (DNS migration) + records prepared by agent — commit: n/a
+- T4 — S4 — owner action (DNS migration) + records prepared by agent — commit: n/a (DNS only; verified L8)
 
 ## Log
 
@@ -51,3 +51,15 @@ Branch `feat/agent-readiness-100`. Validate with `POST https://isitagentready.co
   apex A 64.29.17.65/216.198.79.1, wildcard A, CAA letsencrypt/pki.goog/sectigo, no MX/TXT seen.
 - L5 (slice): branch passed ~400 authored lines after T2 (448); T3 adds ~610. Deliver as one PR with
   per-task commits (T1 ecfe576, T2 8d31bd0, T3) so review can go commit by commit.
+- L6 (evidence): PR #20 merged (467187b), production deploy ok. curl on sacartx.art: Accept
+  text/markdown on /, /precios/, /en/, /blog/ → 200 text/markdown, Vary: Accept, X-Markdown-Tokens;
+  default / stays text/html with Vary: Accept; /.well-known/api-catalog → application/linkset+json +
+  ACAO *; /api/mcp/ initialize/tools/list/get_prices OK, OPTIONS 204; server card 200.
+  Scan: level 4 Agent-Integrated, 11/12 scored pass; only dnsAid fails. T1-T3 verified (S1-S3 pass).
+- L7 (T4 status): blocked on owner — move DNS from Vercel DNS to Cloudflare, enable DNSSEC, add DS at
+  Name.com, then publish _index._agents / _mcp._agents SVCB records.
+- L8 (evidence): DNS moved to Cloudflare (ajay/arushi), DS 2371 13 2 at .art, zone signed; record
+  `_index._agents.sacartx.art HTTPS 1 sacartx.art. alpn=h2 port=443` validates AD=true on dns.google.
+  cloudflare-dns.com (scanner resolver) still served the old Vercel zone (Vercel NS TTL 86400); purged
+  1.1.1.1 cache (NS, DNSKEY, DS, HTTPS, SVCB) → AD=true. Scan: dnsAid pass, dnssecValidated true.
+  Note: wildcard CNAME *.sacartx.art → cname.vercel-dns-017.com also matches _mcp/_a2a._agents.
