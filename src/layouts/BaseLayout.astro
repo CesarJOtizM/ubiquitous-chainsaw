@@ -9,6 +9,7 @@ import { useTranslations } from '../i18n/utils';
 import { areaServed } from '../data/coverage';
 import { business, founderId, paymentMethods } from '../data/business';
 import { aboutPath } from '../i18n/paths';
+import { agentAdvertisement } from '../lib/site-search';
 
 export interface Props {
   title?: string;
@@ -266,6 +267,12 @@ const schemaOrg = {
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
     <meta name="theme-color" content="#B762C1" />
+
+    <!-- Search for Agents: site-wide markdown search at /.well-known/search -->
+    <meta name="agent:instructions" content={agentAdvertisement.instructions} />
+    <meta name="agent:endpoint" content={agentAdvertisement.endpoint} />
+    <meta name="agent:method" content={agentAdvertisement.method} />
+    <meta name="agent:documentation" content={agentAdvertisement.documentation} />
 
     <!-- Canonical & Hreflang -->
     <link rel="canonical" href={canonicalUrl} />

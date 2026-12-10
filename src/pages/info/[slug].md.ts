@@ -1,5 +1,6 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { collectInfoDocs } from '../../lib/info-docs';
+import { agentFrontMatter } from '../../lib/site-search';
 
 export const prerender = true;
 
@@ -9,7 +10,8 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 export const GET: APIRoute = ({ props }) =>
-  new Response(props.markdown, {
+  // The front-matter advertises Search for Agents, like the <meta> tags in HTML.
+  new Response(agentFrontMatter() + props.markdown, {
     headers: {
       'Content-Type': 'text/markdown; charset=utf-8',
       // The HTML page is the URL that should rank. This file is the
