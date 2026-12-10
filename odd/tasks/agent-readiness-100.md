@@ -20,6 +20,9 @@ Branch `feat/agent-readiness-100`. Validate with `POST https://isitagentready.co
 - S3 (mcpServerCard) — "Serve an MCP Server Card (SEP-1649) at /.well-known/mcp/server-card.json
   with serverInfo (name, version), transport endpoint, and capabilities." Decision: build a real
   read-only MCP server (Streamable HTTP, stateless) exposing catalog, prices, FAQ and how to order.
+  No new dependency: hand-rolled JSON-RPC 2.0 (initialize, ping, tools/list, tools/call,
+  notifications → 202). Endpoint `/api/mcp/` (trailingSlash: always). Card lists it; ai-catalog
+  gains an entry for the card.
 - S4 (dnsAid) — "Publish DNS for AI Discovery (DNS-AID) records under your domain, for example
   _index._agents.example.com or _a2a._agents.example.com, using ServiceMode SVCB/HTTPS records
   with alpn and endpoint parameters. Sign the public discovery zone with DNSSEC so validating
@@ -28,9 +31,9 @@ Branch `feat/agent-readiness-100`. Validate with `POST https://isitagentready.co
 
 ## Tasks
 
-- T1 — S1 — inline — commit: pending
-- T2 — S2 — inline — commit: pending
-- T3 — S3 — inline — commit: pending
+- T1 — S1 — inline — commit: ecfe576 (unit tests 4/4; live routing verified at deploy)
+- T2 — S2 — worker (context backstop) — commit: pending
+- T3 — S3 — worker (context backstop) — commit: pending
 - T4 — S4 — owner action (DNS migration) + records prepared by agent — commit: n/a
 
 ## Log
@@ -43,3 +46,6 @@ Branch `feat/agent-readiness-100`. Validate with `POST https://isitagentready.co
 - L3 (evidence): scan 2026-12-10 — pass: robotsTxt, sitemap, linkHeaders, robotsTxtAiRules,
   contentSignals, agentSkills, webMcp, ard; fail scored: dnsAid, markdownNegotiation, apiCatalog,
   mcpServerCard. NS = ns1/ns2.vercel-dns.com, no DS record.
+- L4 (evidence): all 42 static HTML pages declare <link rel="alternate" type="text/markdown">;
+  T1 derives the mapping from it. vercel CLI is broken locally; registrar Name.com; DNS records:
+  apex A 64.29.17.65/216.198.79.1, wildcard A, CAA letsencrypt/pki.goog/sectigo, no MX/TXT seen.
