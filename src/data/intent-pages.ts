@@ -108,6 +108,14 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
             links: [
               { href: '/producto/cuadros-en-acrilico/', label: 'Cuadros en acrílico' },
               { href: '/producto/bases-acrilicas/', label: 'Bases acrílicas' },
+              {
+                href: '/blog/retrato-mascota-acrilico-vs-digital/',
+                label: 'Retrato en acrílico o digital: cuál elegir',
+              },
+              {
+                href: '/blog/convertir-foto-de-mascota-en-obra-de-arte/',
+                label: '5 razones para convertir su foto en arte',
+              },
             ],
           },
           {
@@ -157,6 +165,10 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
             links: [
               { href: '/en/product/acrylic-paintings/', label: 'Acrylic paintings' },
               { href: '/en/product/acrylic-bases/', label: 'Acrylic bases' },
+              {
+                href: '/en/product/custom-phone-cases/',
+                label: 'Hand-painted phone cases with your pet',
+              },
             ],
           },
           {
@@ -182,10 +194,10 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
       es: {
         linkLabel: 'Cuadros de perros',
         h1: 'Cuadros de perros personalizados, pintados a mano en acrílico',
-        metaTitle: 'Cuadros de perros personalizados desde {canvas-12x18} | Sac_Artx',
+        metaTitle: 'Cuadros de perros personalizados, envío a Bogotá | Sac_Artx',
         metaDescription:
-          'Cuadro de tu perro pintado a mano en acrílico desde una foto. Cualquier raza, boceto sin costo y envío a Bogotá, Medellín, Cali y toda Colombia.',
-        lead: 'Me mandas la foto de tu perro y lo pinto a mano en acrílico. Sirve cualquier raza o mestizo, un solo perro o varios en la misma pieza, con envío a toda Colombia.',
+          'Cuadros de perros personalizados pintados a mano en acrílico, desde tu foto. Envío a Bogotá y toda Colombia, boceto sin costo y lienzos desde {canvas-12x18}.',
+        lead: 'Me mandas la foto de tu perro y lo pinto a mano en acrílico. Sirve cualquier raza o mestizo, un solo perro o varios en la misma pieza, con envío a Bogotá y a toda Colombia.',
         whatItIs:
           'Lo pinto sobre lienzo o sobre base de acrílico (metacrilato). En la base, el nombre va en la madera. Antes de pintar te mando un boceto por WhatsApp y los cambios de ese boceto no se cobran.',
         whoFor:
@@ -222,9 +234,9 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
             ],
           },
           {
-            heading: '¿Puedo encargar el cuadro de mi perro desde Medellín, Cali o Barranquilla?',
+            heading: '¿Puedo encargar el cuadro de mi perro desde Bogotá, Medellín, Cali o Barranquilla?',
             paragraphs: [
-              'Sí, desde cualquier ciudad o municipio de Colombia. No necesitas venir a ningún lado: la foto, el boceto y los ajustes van por WhatsApp. Cuando el cuadro de tu perro está listo, te mando una foto y lo despacho con una transportadora aliada, con embalaje seguro y número de seguimiento.',
+              'Sí, desde Bogotá o cualquier otra ciudad o municipio de Colombia. No necesitas venir a ningún lado: la foto, el boceto y los ajustes van por WhatsApp. Cuando el cuadro de tu perro está listo, te mando una foto y lo despacho con una transportadora aliada, con embalaje seguro y número de seguimiento.',
               'El envío va contra entrega y lo pagas cuando llega a tu casa. El valor cambia según la ciudad.',
             ],
           },

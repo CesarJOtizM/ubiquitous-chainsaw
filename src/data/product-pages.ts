@@ -116,6 +116,14 @@ const productConfig: Record<ProductKey, ProductConfig> = {
             a: 'El plazo de 15 a 20 días hábiles corre cuando apruebas el boceto. Antes de eso ajustamos el boceto por WhatsApp y esos cambios no se cobran. El envío sale con el pago completo.',
           },
           {
+            q: '¿Es pintura o arte digital?',
+            a: 'Es pintura acrílica sobre lienzo, hecha a mano. Comparo las dos opciones en',
+            link: {
+              href: '/blog/retrato-mascota-acrilico-vs-digital/',
+              label: 'retrato de mascota en acrílico vs digital',
+            },
+          },
+          {
             q: '¿Pintas mascotas que ya no están?',
             a: 'Sí. Las pinto con las fotos que todavía guardas. Lo cuento en la página de',
             link: {

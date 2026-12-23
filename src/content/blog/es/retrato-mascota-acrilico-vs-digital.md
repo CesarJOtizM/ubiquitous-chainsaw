@@ -74,7 +74,7 @@ Por eso, cada pieza que realizo es única y creada especialmente para cada clien
 
 ## Convierte la foto de tu mascota en una obra de arte
 
-Si buscas un retrato de mascota pintado completamente a mano, puedo ayudarte a transformar tu fotografía favorita en una obra personalizada sobre lienzo, MDF o base acrílica resinada.
+Si buscas un retrato de mascota pintado completamente a mano, puedo ayudarte a transformar tu fotografía favorita en una obra personalizada sobre lienzo, MDF o base acrílica resinada. Aquí puedes ver mis [cuadros de mascotas en acrílico sobre lienzo](/producto/cuadros-en-acrilico/).
 
 Cada retrato se realiza con atención al detalle para capturar la esencia y personalidad de tu mascota.
 

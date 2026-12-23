@@ -50,7 +50,7 @@ Prices for 1 dog, in Colombian pesos. An extra pet on a canvas adds {extra-canva
 - 20×20 cm heart: {canvas-heart-20x20}
 - 10×15 cm base: {base-10x15}, with a heart keychain
 - 12×18 cm base: {base-12x18}, with a heart keychain
-- Phone case with the dog: {case-pet}
+- [Phone case with the dog](/en/product/custom-phone-cases/): {case-pet}
 
 Turnaround is 15 to 20 business days, and it starts when you approve the sketch. I send the sketch on WhatsApp in under 48 hours, and sketch changes are free. You pay 50% to start and 50% when I finish. You pay the carrier for shipping when the piece arrives at your home.
 

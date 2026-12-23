@@ -14,7 +14,7 @@ Abajo te explico cada precio, qué lo hace subir y qué recibes por ese valor.
 
 ## ¿Cuánto cuesta un cuadro de mascota en lienzo?
 
-El lienzo es acrílico sobre tela. El precio depende del tamaño:
+El lienzo es [acrílico sobre tela](/producto/cuadros-en-acrilico/). El precio depende del tamaño:
 
 - 12×18 cm: {canvas-12x18}
 - 20×25 cm: {canvas-20x25}

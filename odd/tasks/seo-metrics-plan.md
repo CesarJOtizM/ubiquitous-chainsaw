@@ -1,0 +1,89 @@
+# Feature: SEO, indexing and measurement plan from live metrics
+
+Improvements driven by Search Console (5 Oct – 21 Dec 2026), GA4 (24 Sep – 22 Dec 2026) and
+Vercel Analytics (last 30 days). Branch: feat/seo-metrics-plan. The user ran the whole plan
+from the checklist "Plan de mejora SEO, indexación y medición" (seo-plan).
+User-provided skills (unzipped, not installed): `%TEMP%/seo-skills/<name>/SKILL.md`.
+
+## Specs
+
+- S1 — "Probar y arreglar el evento generate_lead del formulario" (not in GA4 in 90 days).
+- S2 — "Enviar en whatsapp_click la página y la posición del botón".
+- S3 — "GA4 (panel): filtrar tráfico interno, marcar generate_lead como evento clave y retirar la propiedad vacía Sac_artx" — panel changes need the user's confirmation ("Lo haces tú o lo hago yo en el navegador con tu aprobación").
+- S4 — "Reescribir título y descripción de /retrato-mascota-fallecida/" (179 impressions, CTR 0.6 %, pos 8.1). Skill meta-titulos-descripciones: 3 alternatives, the user picks.
+- S5 — "Reescribir título y descripción de /catalogo/" (74 impressions, 0 clicks, pos 4.9).
+- S6 — "Reescribir título y descripción de /producto/cuadros-en-acrilico/ y del post convertir-foto" (58 and 68 impressions, 0 clicks).
+- S7 — "Reforzar Bogotá en /retratos-perros/" (top query: "cuadros de perros personalizados bogotá", 25 impressions, pos 7.6).
+- S8 — "Enlazar el post acrílico vs digital desde retratos-de-mascotas y cuadros-en-acrilico" (query "cuadros de mascotas acrilico", pos 13.5). Skill seo-interlinking over pages in position 5-10.
+- S9 — "Dar enlaces internos a /en/product/custom-phone-cases/ y pedir indexación en Search Console".
+- S10 — "Agregar cuanto-cuesta-un-cuadro-de-tu-mascota a la lista noindex de /info/*.md" (vercel.json).
+- S11 — "Auditar el sitemap: redirecciones, noindex, canonicals y páginas que faltan". Skill sitemap.
+- S12 — "Auditar y completar los datos estructurados (negocio local, producto, artículo, FAQ)". Skill seo-schema.
+- S13 — "Revisar la home en móvil: primer pantallazo, salida a catálogo, precios y WhatsApp" (555 of 761 sessions land on /).
+- S14 — "Proponerte los cambios concretos de la home antes de tocarla" — design decision owned by the user; propose, do not change.
+- S15 — "Medir home y /catalogo con PageSpeed Insights en móvil" — measure only.
+- S16 — "Auditoría técnica completa del sitio (rastreo, Core Web Vitals, E-E-A-T, SEO local)". Skill seo-super-agent.
+- S17 — "Hacer el mapa de búsquedas y decidir los próximos posts y páginas". Skill mapa-de-busquedas.
+- S18 — "Reescribir en formato citable las páginas que más leen los asistentes de IA". Skill contenido-citable.
+- S19 — "Volver a medir a las 4 semanas en Search Console, GA4 y Vercel" (not runnable before ~2027-01-20).
+
+## Tasks
+
+- [ ] T1 — S1 — inline — commit:
+- [ ] T2 — S2 — inline — commit:
+- [ ] T3 — S3 — blocked on user confirmation for GA4 panel changes
+- [ ] T4 — S4-S6 — titles/descriptions; alternatives to the user first — commit:
+- [ ] T5 — S7 — commit:
+- [ ] T6 — S8-S10 — internal links + noindex — commit:
+- [ ] T7 — S11 — sitemap audit — commit:
+- [ ] T8 — S12 — schema audit; T8a = L12 fixes (no user decision), T8b = L13 (waits on user) — commit:
+- [ ] T9 — S13-S14 — home review + proposal (no change without approval)
+- [ ] T10 — S15-S16 — PageSpeed + technical audit (report); T10a = L17 fixes — commit:
+- [ ] T11 — S17 — search map (report)
+- [ ] T12 — S18 — citable rewrites — commit:
+- [ ] T13 — S19 — re-measure, not before 2027-01-20
+
+## Log
+
+- L1 — User: "apare quiero que revises las mecricas de google analytic google search console y vercel para ver que mejoras mandamos tambien de seo e indexacion de una vez, quiero que entrer y saques las metricas relvantes o prefieres incarme donde las saco y te paso los csv o capturas"
+- L2 — User: "revisa tambien google analytics y hagamos un plan para mejorarlo"
+- L3 — User: "tenemose stsa skills que nos peudne ayudar C:\Users\csar-\Downloads\SEO Skills para esto tambien"
+- L4 — User ran the whole checklist from step 1 (2026-12-23).
+- L5 — Evidence, Search Console: 36 clicks, 1,410 impressions, CTR 2.6 %, pos 7.4; 42 indexed, 13 not (11 /info/*.md noindex by design, 1 redirect error on a no-slash blog URL that now answers 308→200, 1 discovered-not-indexed /en/product/custom-phone-cases/); sitemap OK with 43 URLs.
+- L6 — Evidence, GA4 property sacartx (557900254): 761 sessions, 551 users, 20 whatsapp_click, no generate_lead; / is landing for 555 sessions; ig/social 100 sessions + 8 key events; google/organic 50 sessions, 0 key events; AI Assistant 94 sessions. Tag: GTM-KZK6S278 loads GA4 G-DGVQ013LLR.
+- L7 — Evidence, Vercel (30 days): 451 visitors, 882 views, bounce 68 %; referrers Instagram 79, Google 27, YouTube 21; Colombia 52 %.
+- L8 — T1 result: generate_lead fires on the live site (collect hit observed); /api/contact/ validates input (400 on empty). No code change. T2: whatsapp_click is fired by GTM, not by site code; folded into T3.
+- L9 — S10 done in vercel.json (uncommitted at the time of writing).
+- L10 — Interlinking proposal for T6 (explorer evidence; line numbers are approximate, locate by content). `paragraphs` in intent-pages.ts render as plain text, so links there go in `links[]`:
+  1. src/data/intent-pages.ts (~:109, ES /retratos-de-mascotas/ `links`): anchor "Retrato en acrílico o digital: cuál elegir" → /blog/retrato-mascota-acrilico-vs-digital/
+  2. src/data/product-pages.ts (~:119, ES cuadros-en-acrilico FAQ, new item using `link`): Q "¿Es pintura o impresión?" A "Es pintura acrílica sobre lienzo, hecha a mano. Comparo las dos opciones en" + link "retrato de mascota en acrílico vs digital" → same post
+  3. src/data/intent-pages.ts (~:159, EN pet-portraits `links`): "Hand-painted phone cases with your pet" → /en/product/custom-phone-cases/
+  4. src/content/blog/en/how-i-paint-your-dog-portrait.md (~:53): "Phone case with the dog" → /en/product/custom-phone-cases/
+  5. src/content/blog/en/how-i-paint-your-cat-portrait.md (~:53): "custom phone case with your cat" → same
+  6. src/content/blog/es/retrato-mascota-acrilico-vs-digital.md (~:77): "cuadros de mascotas en acrílico sobre lienzo" → /producto/cuadros-en-acrilico/
+  7. src/content/blog/es/cuanto-cuesta-un-cuadro-de-tu-mascota.md (~:17): "acrílico sobre tela" → /producto/cuadros-en-acrilico/
+  8. src/content/blog/es/como-pinto-el-retrato-de-tu-perro.md (~:38, after "alas de ángel"): "cuadros de mascotas fallecidas" → /retrato-mascota-fallecida/
+  9. same file (~:44): "cuánto cuesta un cuadro de tu mascota" → /blog/cuanto-cuesta-un-cuadro-de-tu-mascota/
+  10. src/content/blog/es/como-elegir-la-mejor-foto.md (~:121): "razones para convertir su foto en arte" → /blog/convertir-foto-de-mascota-en-obra-de-arte/
+  11. src/content/blog/es/convertir-foto-de-mascota-en-obra-de-arte.md (~:23): "cuadros de perros personalizados" → /retratos-perros/
+  Rule: each link must read naturally inside an existing sentence or as one short added sentence; do not invent facts; if an anchor already links there, skip it.
+- L11 — Sitemap audit (T7): no issue. 44/44 URLs 200, self-canonical, no duplicates, none missing, hreflang in sitemap matches HTML on paired pages, no lastmod (keep absent).
+- L12 — Schema audit (T8), fixes that need no user decision (T8a):
+  a. Hreflang bug: Spanish-only posts emit `hreflang="en"` pointing at the Spanish URL. Source: the `?? canonicalUrl` fallback in src/components/BlogPost.astro (~:33-34), contradicting the comment at ~:28. Fix: fall back to `null`; in src/layouts/BaseLayout.astro type both alternate props as `string | null` (~:21-22), apply the home default only when the prop is `undefined` (~:65-66), render each alternate link only when it has a value, x-default = `alternateEs ?? alternateEn` (~:279-281). Every other page must emit exactly the same alternates as before.
+  b. src/pages/catalogo.astro (~:24) and src/pages/en/catalog.astro (~:24): `isPartOf` → `#website` instead of `#business` (all other pages use `#website`).
+  c. src/components/Services.astro (~:250-271): the "Paisajes" service has `offers` with `priceCurrency` and no `price`; remove that `offers` block (quote-only).
+  d. src/pages/precios.astro and src/pages/en/prices.astro (~:23-45): the OfferCatalog omits magnets that the page shows (src/components/Pricing.astro ~:139-159); add `magnetPrices.filter((r) => r.published !== false && !r.companion)` the same way the other lines are added.
+- L13 — Schema audit, waiting on the user (not to be implemented yet): home `aggregateRating` 5/4 hardcoded from Instagram comments (src/components/Testimonials.astro ~:99-127, :232) violates Google's review policy; product `aggregateRating` copied from Google Business reviews (src/components/ProductPage.astro ~:189-232); lead-time conflict "desde el primer abono" (src/i18n/ui.ts ~:259, :661, :120-140, :522-542) vs "desde que apruebas el boceto" (product-pages.ts, returns.ts, HowPage.astro, posts); business address has only a country (BaseLayout.astro ~:104-107); /info/preguntas.md is in the sitemap on purpose (astro.config.mjs ~:67-72).
+- L14 — Search map (T11) next content, by priority: gift page "regalos personalizados para dueños de mascotas"; post "recuerdo de mascota fallecida"; post "cuadro de perro salchicha" (only with real pieces); post "fundas para celular con flores"; post "diferencia entre óleo y acrílico". Finding: Google autocomplete reads "cuadro en acrílico" as acrylic panels ("transparente", "con separadores"), so the S6 title should say "pintado a mano sobre lienzo".
+- L15 — T5 (S7) changes in src/data/intent-pages.ts, ES /retratos-perros/ entry (line numbers approximate). Facts support Bogotá only as a shipping destination (src/data/coverage.ts:1); never write "en Bogotá" as a studio location:
+  1. title (~:185): `Cuadros de perros personalizados desde {canvas-12x18} | Sac_Artx` → `Cuadros de perros personalizados, envío a Bogotá | Sac_Artx`
+  2. description (~:187): `Cuadro de tu perro pintado a mano en acrílico desde una foto. Cualquier raza, boceto sin costo y envío a Bogotá, Medellín, Cali y toda Colombia.` → `Cuadros de perros personalizados pintados a mano en acrílico, desde tu foto. Envío a Bogotá y toda Colombia, boceto sin costo y lienzos desde {canvas-12x18}.`
+  3. lead ending (~:188): `con envío a toda Colombia.` → `con envío a Bogotá y a toda Colombia.`
+  4. heading (~:225): `¿Puedo encargar el cuadro de mi perro desde Medellín, Cali o Barranquilla?` → `¿Puedo encargar el cuadro de mi perro desde Bogotá, Medellín, Cali o Barranquilla?`
+  5. opening (~:227): `Sí, desde cualquier ciudad o municipio de Colombia.` → `Sí, desde Bogotá o cualquier otra ciudad o municipio de Colombia.`
+- L16 — T4 (S4-S6): three title/description alternatives per page were drafted and wait for the user's choice; not to be implemented yet.
+- L17 — Technical audit (T10). PageSpeed API returned 429 (keyless quota 0): not measured. Fixes that need no user decision (T10a):
+  a. public/robots.txt: `Disallow: /_astro/` blocks Googlebot from the site's CSS/JS/fonts and hero image variants. Delete that line from the `*` group and from the AI-search group only; leave the training-bot group untouched.
+  b. src/components/BlogPost.astro (~:148): the byline name is plain text; link it to `aboutPath(lang)`.
+  c. Add to T6: in src/data/intent-pages.ts, ES /retratos-de-mascotas/ `links`, also add "5 razones para convertir su foto en arte" → /blog/convertir-foto-de-mascota-en-obra-de-arte/ (that post has one inbound link).
+  Waiting on the user: intent landing pages have no images (IntentPage.astro); studio city unpublished (src/data/about.ts:9) while intent-pages.ts ~:414 says "si vivo fuera de Bogotá"; generic catalog alt text; 404 canonical (low).
