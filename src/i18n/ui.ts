@@ -140,8 +140,8 @@ export const ui = {
     'services.s3.time': '15–20 días desde el primer abono',
     'services.s3.waMsg': '%C2%A1Hola!%20Quiero%20encargar%20una%20funda%20de%20celular%20personalizada',
     // catalog
-    'catalog.metaTitle': 'Catálogo de cuadros de mascotas pintados a mano · Sac_Artx',
-    'catalog.metaDescription': 'Catálogo de Sac_Artx: retratos, minilienzos magnéticos, bases acrílicas y fundas. Mira piezas reales y encarga la tuya por WhatsApp. Envíos a toda Colombia.',
+    'catalog.metaTitle': 'Cuadros de mascotas: fotos reales y precios | Sac_Artx',
+    'catalog.metaDescription': 'Mira cuadros de perros y gatos ya terminados, pintados a mano desde una foto. Lienzos desde {canvas-12x18} y bases desde {base-10x15}. Envío a toda Colombia.',
     'catalog.crumbHome': 'Inicio',
     'catalog.label': 'Piezas reales',
     'catalog.title': 'Catálogo',

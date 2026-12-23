@@ -62,7 +62,7 @@ Si la luz de tu foto es mala o tienes varias tomas, puedo mejorar la imagen o un
 
 ## ¿Cómo se paga y cuánto tarda?
 
-Pagas el 50% para empezar y el 50% cuando el cuadro está terminado. El plazo es de 15 a 20 días hábiles y empieza a contar cuando apruebas el boceto.
+Pagas el 50% para empezar y el 50% cuando el cuadro está terminado. El plazo es de 15 a 20 días hábiles y empieza a contar desde el primer abono.
 
 El envío va aparte y contra entrega: lo pagas a la transportadora cuando llega a tu casa. Su valor depende de la ciudad. Envío a Bogotá, Medellín, Cali, Barranquilla y al resto del país, también a municipios.
 

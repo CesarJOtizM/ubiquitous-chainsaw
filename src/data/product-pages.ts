@@ -92,9 +92,9 @@ const productConfig: Record<ProductKey, ProductConfig> = {
         linkLabel: 'Cuadros en acrílico',
         category: 'Cuadros en acrílico',
         h1: 'Cuadros en acrílico sobre lienzo, pintados a mano de tu mascota',
-        metaTitle: 'Cuadros en acrílico sobre lienzo de tu mascota | Sac_Artx',
+        metaTitle: 'Cuadros de mascotas en acrílico, pintados a mano | Sac_Artx',
         metaDescription:
-          'Pinto cuadros en acrílico sobre lienzo de tu mascota, desde la foto. Boceto antes de pintar y envío contra entrega en Colombia.',
+          'Cuadros de mascotas en acrílico sobre lienzo, pintados a mano desde tu foto. De 12×18 a 40×50 cm, desde {canvas-12x18}. Ves el boceto antes de pintar.',
         lead: 'Me mandas la foto y la plasmo pelo a pelo sobre el lienzo. Antes de empezar te mando un boceto para que te hagas una idea de cómo puede quedar.',
         whatIncluded: [
           'Acrílico sobre lienzo, desde la foto de tu mascota.',
@@ -113,7 +113,7 @@ const productConfig: Record<ProductKey, ProductConfig> = {
           },
           {
             q: '¿Desde cuándo corre el plazo?',
-            a: 'El plazo de 15 a 20 días hábiles corre cuando apruebas el boceto. Antes de eso ajustamos el boceto por WhatsApp y esos cambios no se cobran. El envío sale con el pago completo.',
+            a: 'El plazo de 15 a 20 días hábiles corre desde el primer abono. Antes de pintar ajustamos el boceto por WhatsApp y esos cambios no se cobran. El envío sale con el pago completo.',
           },
           {
             q: '¿Es pintura o arte digital?',
@@ -158,7 +158,7 @@ const productConfig: Record<ProductKey, ProductConfig> = {
           },
           {
             q: 'When does the turnaround start?',
-            a: 'The 15 to 20 business days start when you approve the sketch. Before that we adjust the sketch on WhatsApp, and those changes are free. The piece ships once payment is complete.',
+            a: 'The 15 to 20 business days run from the first payment. Before I paint, we adjust the sketch on WhatsApp, and those changes are free. The piece ships once payment is complete.',
           },
           {
             q: 'Do you paint pets that have passed away?',

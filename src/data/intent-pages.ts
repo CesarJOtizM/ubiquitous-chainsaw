@@ -400,9 +400,9 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
       es: {
         linkLabel: 'Cuadros para mascotas fallecidas',
         h1: 'Cuadro para tu mascota fallecida: lo pinto a mano, desde las fotos que guardas',
-        metaTitle: 'Cuadros para mascotas fallecidas, pintados a mano · Sac_Artx',
+        metaTitle: 'Cuadros de mascotas fallecidas, pintados a mano | Sac_Artx',
         metaDescription:
-          'Pinto el cuadro de tu mascota que ya no está, en acrílico, desde las fotos que todavía guardas. Boceto antes de pintar y envío a toda Colombia.',
+          'Cuadros de mascotas fallecidas pintados a mano en acrílico, desde las fotos que guardas. Apruebas el boceto antes de pintar y envío a toda Colombia.',
         lead: 'Si ya no está contigo, la pinto con las fotos que todavía guardas. Me escribes por WhatsApp, te mando un boceto antes de pintar y te envío el cuadro a toda Colombia.',
         whatItIs:
           'Lo pinto sobre lienzo o sobre base de acrílico (metacrilato). Sirve la foto que tengas, aunque no sea reciente. Si la luz es mala o tienes varias tomas, puedo mejorar la iluminación o unirlas antes de pintar.',
@@ -423,7 +423,7 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
             ],
           },
           {
-            heading: '¿Puedo encargar el cuadro de mi mascota fallecida si vivo fuera de Bogotá?',
+            heading: '¿Puedo encargar el cuadro de mi mascota fallecida si vivo en otra ciudad?',
             paragraphs: [
               'Sí. Todo se hace por WhatsApp, a tu ritmo: me mandas las fotos que guardas, revisamos juntos el boceto y, cuando el cuadro está listo, te mando una foto antes de enviarlo. Llega a cualquier ciudad o municipio de Colombia.',
               'Lo envío con embalaje seguro y número de seguimiento, por transportadoras aliadas. El envío va contra entrega y su valor depende de la ciudad.',
@@ -471,7 +471,7 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
         h1: '¿Cómo encargar tu retrato de mascota personalizado?',
         metaTitle: '¿Cómo encargar tu retrato en acrílico? | Sac_Artx',
         metaDescription:
-          'Foto, boceto en menos de 48 horas y retrato pintado a mano. El plazo corre al aprobar el boceto. Envío contra entrega en Colombia.',
+          'Foto, boceto en menos de 48 horas y retrato pintado a mano. El plazo corre desde el primer abono. Envío contra entrega en Colombia.',
         lead: 'Hacer tu pedido en Sac_Artx es muy sencillo. Sigue estos pasos y pronto tendrás una obra de arte creada especialmente para ti.',
         whatItIs:
           'El proceso de Sac_Artx tiene cinco pasos: enviar la foto, recibir un boceto digital, aprobar el diseño, pintar la obra y recibir el envío. Sitio: https://sacartx.art/',
@@ -493,7 +493,7 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
         h1: 'How do you commission your custom pet portrait?',
         metaTitle: 'How do you commission your custom pet portrait? | Sac_Artx',
         metaDescription:
-          'A photo, a sketch in under 48 hours, and a hand-painted portrait. Time starts when you approve the sketch. Cash on delivery in Colombia.',
+          'A photo, a sketch in under 48 hours, and a hand-painted portrait. Time runs from the first payment. Cash on delivery in Colombia.',
         lead: 'Ordering from Sac_Artx is simple. Follow these steps and you will soon have a work of art made just for you.',
         whatItIs:
           'The Sac_Artx process has five steps: send the photo, receive a digital sketch, approve the design, paint the piece, and receive the shipment. Website: https://sacartx.art/en/',

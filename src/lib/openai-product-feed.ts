@@ -163,7 +163,7 @@ function absoluteImage(src: string): string {
 
 function fulfillment(): string {
   const { min, max } = LEAD_TIME_DAYS;
-  return `El precio es el valor del encargo. Se abona el 50% para empezar y el 50% al terminar. El plazo es de ${min} a ${max} días hábiles desde que apruebas el boceto. El envío va contra entrega con la transportadora: lo pagas cuando llega a tu casa.`;
+  return `El precio es el valor del encargo. Se abona el 50% para empezar y el 50% al terminar. El plazo es de ${min} a ${max} días hábiles desde el primer abono. El envío va contra entrega con la transportadora: lo pagas cuando llega a tu casa.`;
 }
 
 const FEED_PAGE = {

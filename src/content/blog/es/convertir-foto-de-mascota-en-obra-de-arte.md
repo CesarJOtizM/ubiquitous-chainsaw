@@ -1,6 +1,6 @@
 ---
-title: "5 razones para convertir a tu mascota en arte"
-description: "Por qué pasar la foto de tu mascota a un retrato pintado a mano: un recuerdo físico, su personalidad, una pieza única, un regalo y un homenaje."
+title: "Convertir la foto de tu mascota en un cuadro"
+description: "Cinco razones para convertir la foto de tu mascota en un cuadro pintado a mano: recuerdo físico, personalidad, pieza única, regalo y homenaje. Con ejemplos."
 pubDate: 2026-11-30
 lang: "es"
 slug: "convertir-foto-de-mascota-en-obra-de-arte"

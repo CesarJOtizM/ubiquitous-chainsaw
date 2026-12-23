@@ -52,6 +52,6 @@ Prices for 1 dog, in Colombian pesos. An extra pet on a canvas adds {extra-canva
 - 12×18 cm base: {base-12x18}, with a heart keychain
 - [Phone case with the dog](/en/product/custom-phone-cases/): {case-pet}
 
-Turnaround is 15 to 20 business days, and it starts when you approve the sketch. I send the sketch on WhatsApp in under 48 hours, and sketch changes are free. You pay 50% to start and 50% when I finish. You pay the carrier for shipping when the piece arrives at your home.
+Turnaround is 15 to 20 business days, and it starts at the first payment. I send the sketch on WhatsApp in under 48 hours, and sketch changes are free. You pay 50% to start and 50% when I finish. You pay the carrier for shipping when the piece arrives at your home.
 
 To commission it, message me at +57 301 658 4401 with the photo and the size. The service page is [dog portraits](/en/dog-portraits/). If yours is a cat, the process and the photos are in [how I paint your cat’s portrait](/en/blog/how-i-paint-your-cat-portrait/).
