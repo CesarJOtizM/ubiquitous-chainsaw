@@ -132,7 +132,7 @@ const extraJsonLd = [
             <span aria-current="page">{entry.linkLabel}</span>
           </nav>
           <h1 class="intent-hero__title">{entry.h1}</h1>
-          <p class="intent-hero__intro">{entry.lead} {makerSentence(lang)}</p>
+          <p class="intent-hero__intro">{entry.omitMaker ? entry.lead : `${entry.lead} ${makerSentence(lang)}`}</p>
         </div>
       </header>
 

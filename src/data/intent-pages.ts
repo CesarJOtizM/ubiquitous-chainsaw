@@ -44,6 +44,8 @@ export interface IntentEntry {
   metaTitle: string;
   metaDescription: string;
   lead: string;
+  /** Skip the "painted by" sentence the template appends to the lead. */
+  omitMaker?: boolean;
   whatItIs: string;
   whoFor: string;
   included: string[];
@@ -128,6 +130,7 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
         metaDescription:
           'Cuadros de tu mascota pintados a mano en acrílico desde tu foto: perro, gato u otra. Boceto antes de pintar y envío a Bogotá, Medellín, Cali y toda Colombia.',
         lead: 'Un cuadro de tu mascota pintado a mano en acrílico cuesta desde {canvas-12x18} en lienzo de 12×18 cm, con 1 mascota, y desde {base-10x15} en base acrílica. Pinto perros, gatos, loros, conejos, caballos, hámsters y palomas desde tu foto. El plazo es de 15 a 20 días hábiles desde el primer abono, con envío a toda Colombia.',
+        omitMaker: true,
         whatItIs:
           'La pinto sobre lienzo o sobre base de acrílico (metacrilato). Me escribes por WhatsApp con la foto y, antes de pintar, te mando un boceto. Los cambios del boceto no se cobran.',
         whoFor:
