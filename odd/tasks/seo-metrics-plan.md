@@ -40,7 +40,7 @@ User-provided skills (unzipped, not installed): `%TEMP%/seo-skills/<name>/SKILL.
 - [ ] T9 — S13-S14 — home review + proposal (no change without approval)
 - [ ] T10 — S15-S16 — PageSpeed + technical audit (report); T10a = L17 fixes — commit: a74bf45; PageSpeed home mobile = 90 (pagespeed.web.dev), /catalogo/ not measured
 - [x] T11 — S17 — search map (report, L14)
-- [ ] T12 — S18 — citable rewrites — commit:
+- [x] T12 — S18 — citable rewrites (L24) — commit: see git log "citable leads"
 - [ ] T13 — S19 — re-measure, not before 2027-01-20
 
 ## Log
@@ -106,3 +106,5 @@ User-provided skills (unzipped, not installed): `%TEMP%/seo-skills/<name>/SKILL.
 - L20 — New tasks from L19: T14 copy (titles/descriptions S4-S6, lead time, "otra ciudad" wording); T15 home (remove home ratings JSON-LD, mobile hero order, S14); T16 landing photos + gift page (S17); T3 panel work by the agent without deleting the empty property; T12 waits for the user's approval of the texts.
 - L21 — T15 commit bd76b13 (hero order on mobile: CTAs moved from y=723-841 to y=411-529 at 546px, checked on the dev server; home aggregateRating removed). T14 commit 8245ef7 (titles/descriptions, lead time from the first payment in 15 places plus src/lib/openai-product-feed.ts, "otra ciudad" wording). T3 done in the GA4 panel: internal-traffic filter was already active; generate_lead created as key event; custom dimensions "Texto del enlace" (link_text) and "Clases del enlace" (link_classes). GTM has no whatsapp_click tag; whether those params travel with whatsapp_click is unverified. PageSpeed mobile: / 90, /catalogo/ 98. PR #24.
 - L22 — T16: 2 photos on each of the 8 intent landing pages and new ES-only page /regalos-para-amantes-de-mascotas/ (sitemap, llms.txt, /info twin in the noindex list). Open follow-ups: the footer guide list needs ES/EN pairs so the gift page is not listed there; the shared Service offer starts at $135.000 while the gift page copy says from $85.000; existing copy about Fionita's base ("dos perros negros") may be wrong (two portraits of one dog) — confirm with Sara. T12 citable leads still wait for the user's approval.
+- L23 — User: "va hagamos los links cortos" → commit adding /ig, /historias, /wa, /chat, /tiktok, /fb, /yt, /google (307 to the home with UTM tags) in vercel.json; verified on the PR preview (all eight, with and without trailing slash). They only work on sacartx.art after PR #24 is merged.
+- L24 — User chose "Reescritura completa" for the citable leads (T12, S18): leads rewritten on ES /retratos-de-mascotas/, ES /retrato-mascota-fallecida/ and the acrylic-vs-digital post, prices through tokens, lead time from the first payment.

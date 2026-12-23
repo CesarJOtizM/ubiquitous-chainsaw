@@ -8,7 +8,7 @@ tags: ["retratos de mascotas", "acrílico", "arte digital"]
 cover: "/img/blog/acrilico-vs-digital/pintando-cuadro-desde-arriba.jpg?tr=w-720,f-auto,q-80"
 ---
 
-Si estás pensando en convertir la foto de tu mascota en una obra de arte, probablemente hayas visto opciones tanto de retratos digitales como de retratos pintados a mano. Ambos tienen ventajas, pero ofrecen experiencias muy diferentes.
+Elige un retrato digital si quieres un archivo para redes o para imprimir por tu cuenta. Elige uno en acrílico si quieres una pieza física, pintada a mano, con textura y relieve reales. En Sac_Artx, Sara Amaya Caldas pinta solo a mano: el lienzo de 12×18 cm con 1 mascota cuesta {canvas-12x18} COP y tarda de 15 a 20 días hábiles desde el primer abono.
 
 ## ¿Qué es un retrato digital?
 
