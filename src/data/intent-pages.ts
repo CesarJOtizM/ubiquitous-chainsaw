@@ -46,6 +46,8 @@ export interface IntentEntry {
   lead: string;
   /** Skip the "painted by" sentence the template appends to the lead. */
   omitMaker?: boolean;
+  /** Short answer with price and turnaround, shown after the lead under "En resumen" / "In short". */
+  summary?: string;
   whatItIs: string;
   whoFor: string;
   included: string[];
@@ -74,6 +76,7 @@ type Content = Pick<
   | 'metaTitle'
   | 'metaDescription'
   | 'lead'
+  | 'summary'
   | 'whatItIs'
   | 'whoFor'
   | 'included'
@@ -129,8 +132,10 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
         metaTitle: 'Cuadros de mascotas personalizados desde {canvas-12x18} | Sac_Artx',
         metaDescription:
           'Cuadros de tu mascota pintados a mano en acrílico desde tu foto: perro, gato u otra. Boceto antes de pintar y envío a Bogotá, Medellín, Cali y toda Colombia.',
-        lead: 'Un cuadro de tu mascota pintado a mano en acrílico cuesta desde {canvas-12x18} en lienzo de 12×18 cm, con 1 mascota, y desde {base-10x15} en base acrílica. Pinto perros, gatos, loros, conejos, caballos, hámsters y palomas desde tu foto. El plazo es de 15 a 20 días hábiles desde el primer abono, con envío a toda Colombia.',
+        lead: 'Me mandas la foto y pinto a tu mascota a mano en acrílico. Perro, gato, loro, conejo, caballo, hámster, paloma o la que sea: la pinto desde tu foto.',
         omitMaker: true,
+        summary:
+          'Un cuadro de tu mascota pintado a mano en acrílico cuesta desde {canvas-12x18} en lienzo de 12×18 cm, con 1 mascota, y desde {base-10x15} en base acrílica. Pinto perros, gatos, loros, conejos, caballos, hámsters y palomas desde tu foto. El plazo es de 15 a 20 días hábiles desde el primer abono, con envío a toda Colombia.',
         whatItIs:
           'La pinto sobre lienzo o sobre base de acrílico (metacrilato). Me escribes por WhatsApp con la foto y, antes de pintar, te mando un boceto. Los cambios del boceto no se cobran.',
         whoFor:
@@ -517,7 +522,9 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
         metaTitle: 'Cuadros de mascotas fallecidas, pintados a mano | Sac_Artx',
         metaDescription:
           'Cuadros de mascotas fallecidas pintados a mano en acrílico, desde las fotos que guardas. Apruebas el boceto antes de pintar y envío a toda Colombia.',
-        lead: 'Sí, puedo pintar a tu mascota fallecida con las fotos que todavía guardas, aunque sean viejas o tengan mala luz: corrijo la iluminación o uno varias tomas. El cuadro va pintado a mano en acrílico y cuesta desde {canvas-12x18} en lienzo de 12×18 cm. Ves el boceto por WhatsApp antes de que pinte, los cambios no se cobran y lo envío a toda Colombia.',
+        lead: 'Si ya no está contigo, la pinto con las fotos que todavía guardas. Me escribes por WhatsApp, te mando un boceto antes de pintar y te envío el cuadro a toda Colombia.',
+        summary:
+          'Sí, puedo pintar a tu mascota fallecida con las fotos que todavía guardas, aunque sean viejas o tengan mala luz: corrijo la iluminación o uno varias tomas. El cuadro va pintado a mano en acrílico y cuesta desde {canvas-12x18} en lienzo de 12×18 cm. Ves el boceto por WhatsApp antes de que pinte, los cambios no se cobran y lo envío a toda Colombia.',
         whatItIs:
           'Lo pinto sobre lienzo o sobre base de acrílico (metacrilato). Sirve la foto que tengas, aunque no sea reciente. Si la luz es mala o tienes varias tomas, puedo mejorar la iluminación o unirlas antes de pintar.',
         whoFor:

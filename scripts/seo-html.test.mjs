@@ -91,3 +91,40 @@ test('Spanish landing pages show photos with alt text; the gift page is Spanish-
   const url = `${SITE}/regalos-para-amantes-de-mascotas/`;
   assert.deepEqual(hreflangs(html('regalos-para-amantes-de-mascotas')), { 'es-CO': url, 'x-default': url });
 });
+
+test('three Spanish pages show a summary after the original lead, and so do their markdown twins', built, () => {
+  const text = (fragment) => fragment.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  const pages = [
+    {
+      path: 'retratos-de-mascotas',
+      block: /<p class="intent-hero__intro"[^>]*>([\s\S]*?)<\/p>\s*<aside class="intent-summary"[^>]*>([\s\S]*?)<\/aside>/,
+      // The whole intro: the "painted by" sentence stays out of this page.
+      lead: /^Me mandas la foto y pinto a tu mascota a mano en acrílico\. Perro, gato, loro, conejo, caballo, hámster, paloma o la que sea: la pinto desde tu foto\.$/,
+      summary: /^En resumen Un cuadro de tu mascota pintado a mano en acrílico cuesta desde \$[\d.]+ en lienzo de 12×18 cm, con 1 mascota, y desde \$[\d.]+ en base acrílica\. .* con envío a toda Colombia\.$/,
+    },
+    {
+      path: 'retrato-mascota-fallecida',
+      block: /<p class="intent-hero__intro"[^>]*>([\s\S]*?)<\/p>\s*<aside class="intent-summary"[^>]*>([\s\S]*?)<\/aside>/,
+      lead: /^Si ya no está contigo, la pinto con las fotos que todavía guardas\. Me escribes por WhatsApp, te mando un boceto antes de pintar y te envío el cuadro a toda Colombia\. /,
+      summary: /^En resumen Sí, puedo pintar a tu mascota fallecida .* cuesta desde \$[\d.]+ en lienzo de 12×18 cm\. .* lo envío a toda Colombia\.$/,
+    },
+    {
+      path: 'blog/retrato-mascota-acrilico-vs-digital',
+      block: /<div class="post-prose"[^>]*>\s*<p>([\s\S]*?)<\/p>\s*<blockquote>([\s\S]*?)<\/blockquote>/,
+      lead: /^Si estás pensando en convertir la foto de tu mascota en una obra de arte, .* experiencias muy diferentes\.$/,
+      summary: /^En resumen Elige un retrato digital .* cuesta \$[\d.]+ COP y tarda de 15 a 20 días hábiles desde el primer abono\.$/,
+    },
+  ];
+  for (const { path, block, lead, summary } of pages) {
+    const match = html(path).match(block);
+    assert.ok(match, `${path}: no summary right after the lead`);
+    assert.match(text(match[1]), lead);
+    assert.match(text(match[2]), summary);
+    assert.doesNotMatch(match[2], /[{}]|hidden/);
+
+    const twin = readFileSync(join(DIST, 'info', `${path.split('/').pop()}.md`), 'utf8');
+    const body = text(match[2]).replace(/^En resumen /, '');
+    assert.ok(twin.includes('En resumen'), `${path}: twin has no summary label`);
+    assert.ok(twin.includes(body), `${path}: twin has no summary text`);
+  }
+});

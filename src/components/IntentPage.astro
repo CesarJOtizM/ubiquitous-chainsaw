@@ -16,7 +16,7 @@ import {
   sectionLabels,
 } from '../lib/price-text';
 import { intentEntry, type IntentEntry } from '../data/intent-pages';
-import { profileTopics } from '../lib/intent-markdown';
+import { profileTopics, summaryLabel } from '../lib/intent-markdown';
 
 export interface Props {
   entry: IntentEntry;
@@ -133,6 +133,12 @@ const extraJsonLd = [
           </nav>
           <h1 class="intent-hero__title">{entry.h1}</h1>
           <p class="intent-hero__intro">{entry.omitMaker ? entry.lead : `${entry.lead} ${makerSentence(lang)}`}</p>
+          {entry.summary && (
+            <aside class="intent-summary">
+              <h2>{summaryLabel[lang]}</h2>
+              <p>{entry.summary}</p>
+            </aside>
+          )}
         </div>
       </header>
 
@@ -315,6 +321,29 @@ const extraJsonLd = [
     font-size: 1.0625rem;
     color: var(--color-text-muted);
     line-height: 1.65;
+  }
+
+  .intent-summary {
+    max-width: 720px;
+    margin-top: 20px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    background: var(--color-bg-alt);
+    color: var(--color-text-muted);
+  }
+
+  .intent-summary h2 {
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 4px;
+    color: var(--color-accent-text);
+  }
+
+  .intent-summary p {
+    font-size: 0.9375rem;
+    line-height: 1.6;
   }
 
   .intent-body {

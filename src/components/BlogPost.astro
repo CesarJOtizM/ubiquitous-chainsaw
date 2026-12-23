@@ -300,6 +300,26 @@ const extraJsonLd = [blogPosting, breadcrumb];
     color: var(--color-accent-hover);
   }
 
+  /* Summary box: a quote that opens with a bold "En resumen" line. */
+  .post-prose :global(blockquote) {
+    margin: 0 0 24px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    background: var(--color-bg-alt);
+    color: var(--color-text-muted);
+  }
+
+  .post-prose :global(blockquote p) {
+    margin-bottom: 0;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+
+  .post-prose :global(blockquote strong) {
+    font-size: 0.875rem;
+    color: var(--color-accent-text);
+  }
+
   .post-prose :global(.photo-pair) {
     display: grid;
     grid-template-columns: 1fr 1fr;
