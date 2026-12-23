@@ -18,8 +18,9 @@ export interface Props {
   ogUrl?: string;
   lang?: 'es' | 'en';
   canonicalUrl?: string;
-  alternateEs?: string;
-  alternateEn?: string;
+  /** Alternate URL per language. Omitted: that language's home. Null: no such version, no tag. */
+  alternateEs?: string | null;
+  alternateEn?: string | null;
   markdownAlt?: string | false;
   /** Title for the markdown alternate. Only used when `markdownAlt` is set. */
   markdownAltTitle?: string;
@@ -62,8 +63,8 @@ const title = Astro.props.title ?? t('meta.title');
 const description = Astro.props.description ?? t('meta.description');
 
 const canonicalUrl = canonicalProp ?? (lang === 'en' ? `${SITE}/en/` : `${SITE}/`);
-const alternateEs = alternateEsProp ?? `${SITE}/`;
-const alternateEn = alternateEnProp ?? `${SITE}/en/`;
+const alternateEs = alternateEsProp === undefined ? `${SITE}/` : alternateEsProp;
+const alternateEn = alternateEnProp === undefined ? `${SITE}/en/` : alternateEnProp;
 const ogUrl = Astro.props.ogUrl ?? canonicalUrl;
 const ogImage = /^https?:\/\//.test(ogImageProp)
   ? ogImageProp
@@ -276,9 +277,9 @@ const schemaOrg = {
 
     <!-- Canonical & Hreflang -->
     <link rel="canonical" href={canonicalUrl} />
-    <link rel="alternate" hreflang={hreflangEs} href={alternateEs} />
-    <link rel="alternate" hreflang={hreflangEn} href={alternateEn} />
-    <link rel="alternate" hreflang="x-default" href={alternateEs} />
+    {alternateEs && <link rel="alternate" hreflang={hreflangEs} href={alternateEs} />}
+    {alternateEn && <link rel="alternate" hreflang={hreflangEn} href={alternateEn} />}
+    <link rel="alternate" hreflang="x-default" href={alternateEs ?? alternateEn} />
     {markdownAlt && (
       <link
         rel="alternate"

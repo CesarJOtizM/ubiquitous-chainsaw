@@ -11,6 +11,7 @@ import {
   canvasPrices,
   basePrices,
   casePrices,
+  magnetPrices,
   LEAD_TIME_DAYS,
 } from '../../data/prices';
 import { areaServed } from '../../data/coverage';
@@ -36,6 +37,13 @@ const offerItems = [
     availability: 'https://schema.org/InStock',
   })),
   ...casePrices.map((row) => ({
+    '@type': 'Offer',
+    name: t(row.nameKey as Parameters<typeof t>[0]),
+    price: String(row.price),
+    priceCurrency: 'COP',
+    availability: 'https://schema.org/InStock',
+  })),
+  ...magnetPrices.filter((row) => row.published !== false && !row.companion).map((row) => ({
     '@type': 'Offer',
     name: t(row.nameKey as Parameters<typeof t>[0]),
     price: String(row.price),

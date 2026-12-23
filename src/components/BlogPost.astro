@@ -26,12 +26,11 @@ const canonicalUrl = `${SITE}${blogPostPath(data.slug, lang)}`;
 const homeUrl = `${SITE}${homePath(lang)}`;
 const blogUrl = `${SITE}${blogPath(lang)}`;
 
-// Reciprocal hreflang only when a real translation exists; otherwise self/x-default.
-const selfEs = lang === 'es' ? canonicalUrl : null;
-const selfEn = lang === 'en' ? canonicalUrl : null;
+// Reciprocal hreflang only when a real translation exists. Null tells BaseLayout to
+// omit that language, so an untranslated post emits only its own hreflang and x-default.
 const translationUrl = translation ? `${SITE}${blogPostPath(translation.data.slug, otherLang)}` : null;
-const alternateEs = lang === 'es' ? canonicalUrl : translationUrl ?? canonicalUrl;
-const alternateEn = lang === 'en' ? canonicalUrl : translationUrl ?? canonicalUrl;
+const alternateEs = lang === 'es' ? canonicalUrl : translationUrl;
+const alternateEn = lang === 'en' ? canonicalUrl : translationUrl;
 
 // Language switch target for the navbar: the translated post when it exists,
 // otherwise the blog index in the other language.
@@ -145,7 +144,7 @@ const extraJsonLd = [blogPosting, breadcrumb];
           </nav>
           <h1 class="post-hero__title">{data.title}</h1>
           <p class="post-hero__meta">
-            <span class="post-hero__author">{labels.by} {business.founder}</span>
+            <span class="post-hero__author">{labels.by} <a href={aboutPath(lang)}>{business.founder}</a></span>
             <span aria-hidden="true">·</span>
             <time datetime={data.pubDate.toISOString()}>{labels.published} {pubLabel}</time>
             {updatedLabel && (
@@ -220,12 +219,14 @@ const extraJsonLd = [blogPosting, breadcrumb];
     margin-bottom: 20px;
   }
 
-  .post-crumb a {
+  .post-crumb a,
+  .post-hero__author a {
     color: var(--color-accent-text);
     text-decoration: none;
   }
 
-  .post-crumb a:hover {
+  .post-crumb a:hover,
+  .post-hero__author a:hover {
     text-decoration: underline;
   }
 
