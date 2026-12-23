@@ -81,3 +81,13 @@ test('robots.txt lets crawlers fetch /_astro/', () => {
 test('the home declares no self-served star ratings', built, () => {
   for (const path of ['.', 'en']) assert.doesNotMatch(html(path), /aggregateRating/);
 });
+
+test('Spanish landing pages show photos with alt text; the gift page is Spanish-only', built, () => {
+  for (const slug of ['retratos-de-mascotas', 'retratos-perros', 'retratos-gatos', 'retrato-mascota-fallecida']) {
+    const body = html(slug).match(/<main[\s\S]*<\/main>/)[0];
+    const photos = [...body.matchAll(/<img\b[^>]*\balt="[^"]+"/g)];
+    assert.ok(photos.length >= 2, `${slug}: ${photos.length} photos`);
+  }
+  const url = `${SITE}/regalos-para-amantes-de-mascotas/`;
+  assert.deepEqual(hreflangs(html('regalos-para-amantes-de-mascotas')), { 'es-CO': url, 'x-default': url });
+});

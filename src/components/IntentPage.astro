@@ -28,10 +28,11 @@ const t = useTranslations(lang);
 const labels = sectionLabels[lang];
 
 const SITE = business.site;
-const path = intentPath(topic, lang);
+// Without an altSlug the page is Spanish-only and declares no English version.
+const path = entry.altSlug ? intentPath(topic, lang) : `/${entry.slug}/`;
 const canonicalUrl = `${SITE}${path}`;
-const alternateEs = `${SITE}${intentPath(topic, 'es')}`;
-const alternateEn = `${SITE}${intentPath(topic, 'en')}`;
+const alternateEs = entry.altSlug ? `${SITE}${intentPath(topic, 'es')}` : canonicalUrl;
+const alternateEn = entry.altSlug ? `${SITE}${intentPath(topic, 'en')}` : null;
 const markdownAlt = `${SITE}/info/${entry.slug}.md`;
 const homeUrl = `${SITE}${homePath(lang)}`;
 
@@ -45,6 +46,11 @@ const relatedTitle = lang === 'en' ? 'Related pages' : 'Páginas relacionadas';
 const showProfiles = profileTopics.has(topic);
 const pricesLabel = t('prices.navLabel');
 const catalogLabel = lang === 'en' ? 'Catalog' : 'Catálogo';
+
+const photos = (entry.photos ?? []).map((photo) => ({
+  ...photo,
+  srcset: [360, 560, 720].map((w) => `${photo.src}?tr=w-${w},f-auto,q-80 ${w}w`).join(', '),
+}));
 
 const serviceAmounts = [
   ...canvasPrices.map((row) => row.price),
@@ -71,6 +77,7 @@ const extraJsonLd = [
     '@id': `${canonicalUrl}#service`,
     name: entry.h1,
     description: entry.metaDescription,
+    ...(photos[0] && { image: `${SITE}${photos[0].src}` }),
     url: canonicalUrl,
     serviceType: entry.linkLabel,
     provider: { '@id': `${SITE}/#business` },
@@ -148,6 +155,26 @@ const extraJsonLd = [
           </p>
         </section>
 
+        {photos.length > 0 && (
+          <div class="intent-photos">
+            {photos.map((photo) => (
+              <figure>
+                <img
+                  src={`${photo.src}?tr=w-720,f-auto,q-80`}
+                  srcset={photo.srcset}
+                  sizes="(max-width: 760px) 46vw, 352px"
+                  alt={photo.alt}
+                  width={photo.width}
+                  height={photo.height}
+                  loading="lazy"
+                  decoding="async"
+                />
+                {photo.caption && <figcaption>{photo.caption}</figcaption>}
+              </figure>
+            ))}
+          </div>
+        )}
+
         <section class="intent-section">
           <h2>{labels.whoFor}</h2>
           <p>{entry.whoFor}</p>
@@ -179,8 +206,8 @@ const extraJsonLd = [
             ))}
             {section.links && section.links.length > 0 && (
               <p>
-                {section.links.map((link) => (
-                  <a href={link.href} data-astro-prefetch="viewport">{link.label}</a>
+                {section.links.map((link, i) => (
+                  <>{i > 0 && ' · '}<a href={link.href} data-astro-prefetch="viewport">{link.label}</a></>
                 ))}
               </p>
             )}
@@ -339,6 +366,32 @@ const extraJsonLd = [
   .intent-section a:hover,
   .intent-related a:hover {
     color: var(--color-accent-hover);
+  }
+
+  .intent-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .intent-photos figure {
+    margin: 0;
+    min-width: 0;
+  }
+
+  .intent-photos img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    background: var(--color-bg-alt);
+  }
+
+  .intent-photos figcaption {
+    margin-top: 10px;
+    font-size: 0.875rem;
+    line-height: 1.4;
+    color: var(--color-text-muted);
   }
 
   .intent-related {

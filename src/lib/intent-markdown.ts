@@ -71,7 +71,7 @@ export function intentMarkdown(entry: IntentEntry): string {
   const parts: string[] = [
     `# ${entry.h1}`,
     '',
-    `> ${entry.lang === 'en' ? 'Cite this page' : 'Citar esta página'}: ${business.site}${intentPath(entry.topic, entry.lang)}`,
+    `> ${entry.lang === 'en' ? 'Cite this page' : 'Citar esta página'}: ${business.site}${entry.altSlug ? intentPath(entry.topic, entry.lang) : `/${entry.slug}/`}`,
     '',
     entry.lead,
     '',

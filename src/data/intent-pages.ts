@@ -14,13 +14,26 @@ import { intentSlugs, intentTopics, type IntentTopic, type Lang } from '../i18n/
 export type PriceVariant = 'bullets' | 'bulletsSuggested' | 'summaryHow';
 export type WhereVariant = 'studio' | 'colombia';
 
+/** Catalog photo, `/img/<line>/<nn>.jpg`. Width and height are the upright original's. */
+interface PhotoFile {
+  src: string;
+  width: number;
+  height: number;
+}
+
+export interface IntentPhoto extends PhotoFile {
+  alt: string;
+  caption?: string;
+}
+
 export interface IntentEntry {
+  /** On a Spanish-only page (`altSlug: null`), the topic it belongs to. */
   topic: IntentTopic;
   lang: Lang;
   /** Route slug in this language, e.g. 'retratos-de-mascotas'. */
   slug: string;
-  /** Route slug in the other language (for reciprocal hreflang). */
-  altSlug: string;
+  /** Route slug in the other language (for reciprocal hreflang). Null: Spanish-only page. */
+  altSlug: string | null;
   /** Singular animal noun in this language, fed to the price helpers. */
   noun: string;
   priceVariant: PriceVariant;
@@ -40,6 +53,8 @@ export interface IntentEntry {
   includedNote?: string;
   /** Extra sections unique to this page. Headings are real search questions. */
   sections?: IntentSection[];
+  /** Finished pieces shown after the first section. */
+  photos?: IntentPhoto[];
   /** Related topic keys for internal links. */
   related: IntentTopic[];
 }
@@ -70,6 +85,7 @@ interface TopicConfig {
   priceVariant: PriceVariant;
   whereVariant: WhereVariant;
   related: IntentTopic[];
+  photos?: (PhotoFile & { alt: Record<Lang, string>; caption?: Record<Lang, string> })[];
   content: Record<Lang, Content>;
 }
 
@@ -79,6 +95,31 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
     priceVariant: 'bulletsSuggested',
     whereVariant: 'studio',
     related: ['dogs', 'cats', 'memorial'],
+    photos: [
+      {
+        src: '/img/cuadros-mascotas/13.jpg',
+        width: 768,
+        height: 1024,
+        alt: {
+          es: 'Lienzo en un caballete pequeño con una gata tricolor y tres perros pintados en acrílico, cada uno con su nombre, sobre fondo lila y azul',
+          en: 'Canvas on a small easel with a calico cat and three dogs painted in acrylic, each with its name, on a lilac and blue background',
+        },
+        caption: {
+          es: 'Una gata y tres perros en un solo lienzo.',
+          en: 'One cat and three dogs on a single canvas.',
+        },
+      },
+      {
+        src: '/img/cuadros-mascotas/11.jpg',
+        width: 960,
+        height: 1280,
+        alt: {
+          es: 'Lienzo con la gata Princesa y el perro Coco pintados en acrílico, junto a las fotos reales de cada uno',
+          en: 'Canvas with Princesa the cat and Coco the dog painted in acrylic, next to the real photo of each one',
+        },
+        caption: { es: 'Princesa y Coco, junto a sus fotos.', en: 'Princesa and Coco, next to their photos.' },
+      },
+    ],
     content: {
       es: {
         linkLabel: 'Cuadros de mascotas',
@@ -115,6 +156,10 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
               {
                 href: '/blog/convertir-foto-de-mascota-en-obra-de-arte/',
                 label: '5 razones para convertir su foto en arte',
+              },
+              {
+                href: '/regalos-para-amantes-de-mascotas/',
+                label: 'Regalos personalizados para dueños de mascotas',
               },
             ],
           },
@@ -190,6 +235,28 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
     priceVariant: 'bullets',
     whereVariant: 'studio',
     related: ['cats', 'pets', 'memorial'],
+    photos: [
+      {
+        src: '/img/cuadros-mascotas/01.jpg',
+        width: 3024,
+        height: 4032,
+        alt: {
+          es: 'Cuadro en acrílico sobre lienzo de Toby, un perro café de hocico negro, echado sobre fondo azul con su nombre arriba',
+          en: 'Acrylic on canvas of Toby, a brown dog with a black muzzle, lying down on a blue background with his name above',
+        },
+        caption: { es: 'Toby, en lienzo.', en: 'Toby, on canvas.' },
+      },
+      {
+        src: '/img/bases-acrilicas/13.jpg',
+        width: 960,
+        height: 1280,
+        alt: {
+          es: 'Base acrílica con los perros Mia y Azul, negros con marcas café, pintados sobre corazones lila y azul y con sus nombres en la madera',
+          en: 'Acrylic base with the dogs Mia and Azul, black with tan markings, painted over lilac and blue hearts, their names on the wood',
+        },
+        caption: { es: 'Mia y Azul, juntos en una base.', en: 'Mia and Azul, together on one base.' },
+      },
+    ],
     content: {
       es: {
         linkLabel: 'Cuadros de perros',
@@ -293,6 +360,28 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
     priceVariant: 'bullets',
     whereVariant: 'studio',
     related: ['dogs', 'pets', 'memorial'],
+    photos: [
+      {
+        src: '/img/bases-acrilicas/02.jpg',
+        width: 960,
+        height: 1280,
+        alt: {
+          es: 'Base acrílica con el retrato de Amelia, una gata tricolor de ojos verdes, sobre un corazón azul, con su nombre en la madera y su foto al lado',
+          en: 'Acrylic base with the portrait of Amelia, a green-eyed calico cat, over a blue heart, with her name on the wood and her photo beside it',
+        },
+        caption: { es: 'Amelia, en una base acrílica.', en: 'Amelia, on an acrylic base.' },
+      },
+      {
+        src: '/img/cuadros-mascotas/06.jpg',
+        width: 3072,
+        height: 4096,
+        alt: {
+          es: 'Cuadro en acrílico sobre lienzo de un gato naranja atigrado, con fondo de franjas moradas, rosadas y azules, junto a su foto',
+          en: 'Acrylic on canvas of an orange tabby cat against purple, pink and blue stripes, next to its photo',
+        },
+        caption: { es: 'Un gato naranja, junto a su foto.', en: 'An orange cat, next to its photo.' },
+      },
+    ],
     content: {
       es: {
         linkLabel: 'Cuadros de gatos',
@@ -396,6 +485,28 @@ const topicConfig: Record<IntentTopic, TopicConfig> = {
     priceVariant: 'bullets',
     whereVariant: 'studio',
     related: ['pets', 'how', 'dogs'],
+    photos: [
+      {
+        src: '/img/cuadros-mascotas/08.jpg',
+        width: 960,
+        height: 1280,
+        alt: {
+          es: 'Retrato en acrílico de un gato negro con aureola dorada, pintado sobre un lienzo rosado en forma de corazón',
+          en: 'Acrylic portrait of a black cat with a golden halo, painted on a pink heart-shaped canvas',
+        },
+        caption: { es: 'Un gato negro, con su aureola.', en: 'A black cat, with its halo.' },
+      },
+      {
+        src: '/img/cuadros-mascotas/09.jpg',
+        width: 1202,
+        height: 1600,
+        alt: {
+          es: 'Retrato en acrílico de un perrito blanco con aureola dorada, pintado sobre un lienzo lila en forma de corazón',
+          en: 'Acrylic portrait of a small white dog with a golden halo, painted on a lilac heart-shaped canvas',
+        },
+        caption: { es: 'Un perrito blanco, sobre un corazón lila.', en: 'A small white dog, on a lilac heart.' },
+      },
+    ],
     content: {
       es: {
         linkLabel: 'Cuadros para mascotas fallecidas',
@@ -529,14 +640,116 @@ function buildEntry(topic: IntentTopic, lang: Lang): IntentEntry {
     priceVariant: cfg.priceVariant,
     whereVariant: cfg.whereVariant,
     related: cfg.related,
+    photos: cfg.photos?.map(({ alt, caption, ...file }) => ({
+      ...file,
+      alt: alt[lang],
+      caption: caption?.[lang],
+    })),
     ...withPriceTokens(content, lang),
   };
 }
 
-/** All intent entries keyed by `${topic}-${lang}`. */
-export const intentPages: Record<string, IntentEntry> = Object.fromEntries(
-  intentTopics.flatMap((topic) => langs.map((lang) => [`${topic}-${lang}`, buildEntry(topic, lang)]))
+/** Gift page. Spanish only, so it has no entry in `intentSlugs`, which pairs both languages. */
+export const giftEntry: IntentEntry = withPriceTokens<IntentEntry>(
+  {
+    topic: 'pets',
+    lang: 'es',
+    slug: 'regalos-para-amantes-de-mascotas',
+    altSlug: null,
+    noun: 'mascota',
+    priceVariant: 'bullets',
+    whereVariant: 'studio',
+    related: ['pets', 'dogs', 'cats', 'memorial'],
+    linkLabel: 'Regalos para dueños de mascotas',
+    h1: 'Regalos personalizados para dueños de mascotas, pintados a mano desde una foto',
+    metaTitle: 'Regalos personalizados para dueños de mascotas | Sac_Artx',
+    metaDescription:
+      'Regalos personalizados para dueños de mascotas: cuadros, bases, fundas e imanes pintados a mano desde una foto. Desde {magnet}, con envío a toda Colombia.',
+    lead: 'Regálale a su mascota pintada a mano: en un cuadro, una base acrílica, una funda de celular o un minilienzo con imán. Me mandas la foto por WhatsApp y la pinto en acrílico, desde {magnet}.',
+    whatItIs:
+      'Es un regalo hecho por encargo, con la cara de su perro, su gato o la mascota que tenga. Antes de pintar te mando un boceto por WhatsApp para que lo apruebes, y los cambios de ese boceto no se cobran.',
+    whoFor:
+      'Para ti, si quieres darle algo personal a alguien que adora a su mascota: tu pareja, tu mamá, un amigo. También si esa persona perdió a su perro o a su gato y quieres regalarle un recuerdo.',
+    included: [
+      'La mascota pintada a mano en acrílico, desde la foto que me mandes.',
+      'Boceto por WhatsApp antes de pintar. Los cambios del boceto no se cobran.',
+      'Un llavero en forma de corazón con el nombre que quieras, cuando la pieza es una base.',
+      'Una foto del trabajo terminado, antes de enviarlo.',
+      'Embalaje y número de seguimiento dentro de Colombia.',
+    ],
+    photos: [
+      {
+        src: '/img/bases-acrilicas/01.jpg',
+        width: 960,
+        height: 1280,
+        alt: 'Base acrílica con el retrato de Cassiel, un perro café de ojos azules, sobre un corazón rosado, junto a un llavero de corazón con su nombre',
+        caption: 'Cassiel, con su llavero.',
+      },
+      {
+        src: '/img/cuadros-mascotas/03.jpg',
+        width: 3024,
+        height: 4032,
+        alt: 'Cuadro en acrílico sobre lienzo de un perro dorado de pelo largo con la lengua afuera, sobre fondo lila, en un caballete pequeño de madera',
+        caption: 'Un perro dorado, en lienzo.',
+      },
+    ],
+    sections: [
+      {
+        heading: '¿Qué regalarle a alguien que ama a su mascota?',
+        paragraphs: [
+          'Un cuadro, si tiene una pared o una repisa para ponerlo: el lienzo de 12×18 cm cuesta {canvas-12x18} y el corazón de 20×20 cm, {canvas-heart-20x20}. Una base acrílica, si prefieres algo para el escritorio: cuesta desde {base-10x15}, lleva el nombre en la madera y trae un llavero corazón.',
+          'Para usar todos los días está la funda de celular con su mascota, por {case-pet}. Para eso necesito el modelo del celular. El minilienzo con imán, para la nevera, cuesta {magnet}, o {magnet-addon} si lo pides junto con otro producto.',
+        ],
+        links: [
+          { href: '/producto/cuadros-en-acrilico/', label: 'Cuadros en acrílico' },
+          { href: '/producto/bases-acrilicas/', label: 'Bases acrílicas' },
+          { href: '/producto/fundas-personalizadas/', label: 'Fundas personalizadas' },
+          { href: '/producto/imanes-de-lienzo/', label: 'Minilienzos con imán' },
+          { href: '/precios/', label: 'Todos los precios' },
+        ],
+      },
+      {
+        heading: '¿Qué regalo personalizado sirve para los amantes de los perros?',
+        paragraphs: [
+          'Uno con su propio perro, no con uno genérico. Lo pinto de cualquier raza o mestizo, y si tiene varios pueden ir en la misma pieza. No hace falta que salgan juntos en la foto: puedo unir tomas distintas. En el catálogo hay perros y gatos ya terminados para que compares formatos.',
+        ],
+        links: [
+          { href: '/retratos-perros/', label: 'Cuadros de perros personalizados' },
+          { href: '/catalogo/', label: 'Ver el catálogo' },
+        ],
+      },
+      {
+        heading: '¿Cómo consigo la foto si el regalo es sorpresa?',
+        paragraphs: [
+          'Reúne varias fotos que ya tengas de su mascota y mándamelas. No tienes que escoger por tu cuenta: las comparo y te ayudo a elegir la que mejor funcione. Sirven más las que dejan ver los ojos, las orejas y el color real del pelaje.',
+        ],
+        links: [{ href: '/blog/como-elegir-la-mejor-foto-mascota/', label: 'Guía para elegir la foto' }],
+      },
+      {
+        heading: '¿Con cuánto tiempo encargo el regalo?',
+        paragraphs: [
+          'El plazo es de 15 a 20 días hábiles desde el primer abono, y a eso súmale el envío. Si es para un cumpleaños, un aniversario o Navidad, cuenta esos días hacia atrás desde la fecha.',
+          'El envío llega a toda Colombia y va contra entrega: quien recibe el paquete le paga a la transportadora, según la ciudad. Tenlo en cuenta si lo mandas directo a la otra persona.',
+        ],
+      },
+      {
+        heading: '¿Viene empacado para regalo?',
+        paragraphs: [
+          'Hay opciones de empaque especial para regalo. Escríbeme por WhatsApp que es para regalar y te cuento cuáles están disponibles.',
+        ],
+      },
+    ],
+  },
+  'es',
 );
+
+/** All intent entries keyed by `${topic}-${lang}`, plus the Spanish-only gift page. */
+export const intentPages: Record<string, IntentEntry> = {
+  ...Object.fromEntries(
+    intentTopics.flatMap((topic) => langs.map((lang) => [`${topic}-${lang}`, buildEntry(topic, lang)]))
+  ),
+  'gifts-es': giftEntry,
+};
 
 /** Typed accessor for a single entry. */
 export function intentEntry(topic: IntentTopic, lang: Lang): IntentEntry {
