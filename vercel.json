@@ -100,6 +100,22 @@
     }
   ],
   "redirects": [
+    { "source": "/ig", "destination": "/?utm_source=ig&utm_medium=social&utm_campaign=bio", "permanent": false },
+    { "source": "/ig/", "destination": "/?utm_source=ig&utm_medium=social&utm_campaign=bio", "permanent": false },
+    { "source": "/historias", "destination": "/?utm_source=ig&utm_medium=social&utm_campaign=historias", "permanent": false },
+    { "source": "/historias/", "destination": "/?utm_source=ig&utm_medium=social&utm_campaign=historias", "permanent": false },
+    { "source": "/wa", "destination": "/?utm_source=whatsapp&utm_medium=social&utm_campaign=perfil", "permanent": false },
+    { "source": "/wa/", "destination": "/?utm_source=whatsapp&utm_medium=social&utm_campaign=perfil", "permanent": false },
+    { "source": "/chat", "destination": "/?utm_source=whatsapp&utm_medium=social&utm_campaign=chat", "permanent": false },
+    { "source": "/chat/", "destination": "/?utm_source=whatsapp&utm_medium=social&utm_campaign=chat", "permanent": false },
+    { "source": "/tiktok", "destination": "/?utm_source=tiktok&utm_medium=social&utm_campaign=bio", "permanent": false },
+    { "source": "/tiktok/", "destination": "/?utm_source=tiktok&utm_medium=social&utm_campaign=bio", "permanent": false },
+    { "source": "/fb", "destination": "/?utm_source=facebook&utm_medium=social&utm_campaign=perfil", "permanent": false },
+    { "source": "/fb/", "destination": "/?utm_source=facebook&utm_medium=social&utm_campaign=perfil", "permanent": false },
+    { "source": "/yt", "destination": "/?utm_source=youtube&utm_medium=social&utm_campaign=canal", "permanent": false },
+    { "source": "/yt/", "destination": "/?utm_source=youtube&utm_medium=social&utm_campaign=canal", "permanent": false },
+    { "source": "/google", "destination": "/?utm_source=google&utm_medium=organic&utm_campaign=perfil-empresa", "permanent": false },
+    { "source": "/google/", "destination": "/?utm_source=google&utm_medium=organic&utm_campaign=perfil-empresa", "permanent": false },
     {
       "source": "/retratos-mascotas-colombia",
       "destination": "/retratos-de-mascotas/",
