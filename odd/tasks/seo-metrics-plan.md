@@ -29,17 +29,17 @@ User-provided skills (unzipped, not installed): `%TEMP%/seo-skills/<name>/SKILL.
 
 ## Tasks
 
-- [ ] T1 — S1 — inline — commit:
-- [ ] T2 — S2 — inline — commit:
+- [x] T1 — S1 — inline — no code change (L8)
+- [-] T2 — S2 — dropped: fired by GTM, folded into T3 (L8)
 - [ ] T3 — S3 — blocked on user confirmation for GA4 panel changes
 - [ ] T4 — S4-S6 — titles/descriptions; alternatives to the user first — commit:
-- [ ] T5 — S7 — commit:
-- [ ] T6 — S8-S10 — internal links + noindex — commit:
-- [ ] T7 — S11 — sitemap audit — commit:
-- [ ] T8 — S12 — schema audit; T8a = L12 fixes (no user decision), T8b = L13 (waits on user) — commit:
+- [x] T5 — S7 — commit: 7ad6044
+- [x] T6 — S8-S10 — internal links + noindex — commit: 7ad6044 (Search Console indexing request pending deploy)
+- [x] T7 — S11 — sitemap audit — no issue (L11)
+- [ ] T8 — S12 — schema audit; T8a = L12 fixes (no user decision), T8b = L13 (waits on user) — T8a commit: a74bf45
 - [ ] T9 — S13-S14 — home review + proposal (no change without approval)
-- [ ] T10 — S15-S16 — PageSpeed + technical audit (report); T10a = L17 fixes — commit:
-- [ ] T11 — S17 — search map (report)
+- [ ] T10 — S15-S16 — PageSpeed + technical audit (report); T10a = L17 fixes — commit: a74bf45; PageSpeed home mobile = 90 (pagespeed.web.dev), /catalogo/ not measured
+- [x] T11 — S17 — search map (report, L14)
 - [ ] T12 — S18 — citable rewrites — commit:
 - [ ] T13 — S19 — re-measure, not before 2027-01-20
 
@@ -87,3 +87,4 @@ User-provided skills (unzipped, not installed): `%TEMP%/seo-skills/<name>/SKILL.
   b. src/components/BlogPost.astro (~:148): the byline name is plain text; link it to `aboutPath(lang)`.
   c. Add to T6: in src/data/intent-pages.ts, ES /retratos-de-mascotas/ `links`, also add "5 razones para convertir su foto en arte" → /blog/convertir-foto-de-mascota-en-obra-de-arte/ (that post has one inbound link).
   Waiting on the user: intent landing pages have no images (IntentPage.astro); studio city unpublished (src/data/about.ts:9) while intent-pages.ts ~:414 says "si vivo fuera de Bogotá"; generic catalog alt text; 404 canonical (low).
+- L18 — a74bf45 verified by gentle-ai-verify (all six rules met, differential over 43 pages) and native review review-b7f2dd5dc860a58a approved; advisory findings asked for render-level tests, added in scripts/seo-html.test.mjs (run with DIST_DIR=dist/client npm test).
