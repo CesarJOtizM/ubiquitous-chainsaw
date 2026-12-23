@@ -77,3 +77,7 @@ test('robots.txt lets crawlers fetch /_astro/', () => {
   assert.equal(robots.match(/^Disallow: \/api\/\s*$/gm).length, 2);
   assert.equal(robots.match(/^Disallow: \/_image\s*$/gm).length, 2);
 });
+
+test('the home declares no self-served star ratings', built, () => {
+  for (const path of ['.', 'en']) assert.doesNotMatch(html(path), /aggregateRating/);
+});

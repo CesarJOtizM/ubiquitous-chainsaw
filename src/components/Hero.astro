@@ -428,8 +428,9 @@ const heroSizes = '(max-width: 768px) 92vw, 540px';
       padding-bottom: 32px;
     }
 
+    /* Headline, text and CTAs come before the image on narrow viewports */
     .hero__image-wrap {
-      order: -1;
+      order: 1;
     }
 
     .hero__placeholder {
