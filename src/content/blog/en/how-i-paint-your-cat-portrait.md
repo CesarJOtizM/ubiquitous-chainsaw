@@ -50,6 +50,6 @@ The price matches a dog portrait, because the piece is the canvas, the base, or 
 - 20×20 cm heart: {canvas-heart-20x20}
 - 10×15 cm base: {base-10x15}, with a heart keychain
 - 12×18 cm base: {base-12x18}, with a heart keychain
-- Phone case with the cat: {case-pet}
+- [Custom phone case with your cat](/en/product/custom-phone-cases/): {case-pet}
 
-Turnaround is 15 to 20 business days from the moment you approve the sketch. You pay 50% to start and 50% when I finish. Message me at +57 301 658 4401 with the photo and the size. The service page is [cat portraits](/en/cat-portraits/). The dog version, with different photos, is [how I paint your dog’s portrait](/en/blog/how-i-paint-your-dog-portrait/).
+Turnaround is 15 to 20 business days from the first payment. You pay 50% to start and 50% when I finish. Message me at +57 301 658 4401 with the photo and the size. The service page is [cat portraits](/en/cat-portraits/). The dog version, with different photos, is [how I paint your dog’s portrait](/en/blog/how-i-paint-your-dog-portrait/).

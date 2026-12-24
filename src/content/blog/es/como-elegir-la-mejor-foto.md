@@ -118,7 +118,7 @@ No tienes que escogerla por tu cuenta, ¡con gusto te ayudo!
 
 ## ¿Lista para convertir la foto de tu peludito en una obra de arte?
 
-Ahora que sabes qué características debe tener una buena fotografía, estás un paso más cerca de tener un retrato personalizado de tu compañero de cuatro patas.
+Ahora que sabes qué características debe tener una buena fotografía, estás un paso más cerca de tener un retrato personalizado de tu compañero de cuatro patas. Si todavía lo estás pensando, lee estas [razones para convertir su foto en arte](/blog/convertir-foto-de-mascota-en-obra-de-arte/).
 
 Y recuerda: si tienes varias fotografías y no sabes cuál elegir, puedes enviármelas y te ayudaré a revisar cuál funciona mejor como referencia.
 

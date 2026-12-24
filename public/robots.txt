@@ -3,7 +3,6 @@ User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /api/
-Disallow: /_astro/
 Disallow: /_image
 
 # ── Búsqueda en IAs ───────────────────────────────────────────────────────────
@@ -23,7 +22,6 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Allow: /img/
 Disallow: /api/
-Disallow: /_astro/
 Disallow: /_image
 
 # ── Entrenamiento de modelos — solo las imágenes ─────────────────────────────

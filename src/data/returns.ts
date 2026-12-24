@@ -62,7 +62,7 @@ export const returnsCopy: Record<Lang, PrivacyCopy> = {
             type: 'p',
             parts: [
               {
-                text: `Te mando un boceto digital por WhatsApp en menos de 48 horas. Los cambios de ese boceto no te los cobro. Empiezo a pintar cuando apruebas el boceto. Cuento los ${min} a ${max} días hábiles desde esa aprobación. El proceso está en `,
+                text: `Te mando un boceto digital por WhatsApp en menos de 48 horas. Los cambios de ese boceto no te los cobro. Empiezo a pintar cuando apruebas el boceto. Cuento los ${min} a ${max} días hábiles desde el primer abono. El proceso está en `,
               },
               { text: 'cómo funciona', href: howPath('es') },
               { text: '.' },
@@ -162,7 +162,7 @@ export const returnsCopy: Record<Lang, PrivacyCopy> = {
             type: 'p',
             parts: [
               {
-                text: `I send you a digital sketch on WhatsApp in under 48 hours. I do not charge for changes to that sketch. I start painting when you approve it. I count the ${min} to ${max} business days from that approval. The steps are on `,
+                text: `I send you a digital sketch on WhatsApp in under 48 hours. I do not charge for changes to that sketch. I start painting when you approve it. I count the ${min} to ${max} business days from the first payment. The steps are on `,
               },
               { text: 'how it works', href: howPath('en') },
               { text: '.' },

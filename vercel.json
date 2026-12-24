@@ -83,7 +83,7 @@
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
     },
     {
-      "source": "/info/:file(inicio|home|catalogo|catalog|sobre-mi|about|privacidad|privacy|devoluciones|returns|blog-en|blog|cuadros-en-acrilico|bases-acrilicas|fundas-personalizadas|cuadros-de-diferentes-tamanos|imanes-de-lienzo|acrylic-paintings|acrylic-bases|custom-phone-cases|paintings-different-sizes|canvas-magnets|como-elegir-la-mejor-foto-mascota|como-pinto-el-retrato-de-tu-gato|como-pinto-el-retrato-de-tu-perro|how-to-choose-the-best-photo|how-i-paint-your-dog-portrait|how-i-paint-your-cat-portrait|convertir-foto-de-mascota-en-obra-de-arte|retrato-mascota-acrilico-vs-digital).md",
+      "source": "/info/:file(inicio|home|catalogo|catalog|sobre-mi|about|privacidad|privacy|devoluciones|returns|blog-en|blog|cuadros-en-acrilico|bases-acrilicas|fundas-personalizadas|cuadros-de-diferentes-tamanos|imanes-de-lienzo|acrylic-paintings|acrylic-bases|custom-phone-cases|paintings-different-sizes|canvas-magnets|como-elegir-la-mejor-foto-mascota|como-pinto-el-retrato-de-tu-gato|como-pinto-el-retrato-de-tu-perro|how-to-choose-the-best-photo|how-i-paint-your-dog-portrait|how-i-paint-your-cat-portrait|convertir-foto-de-mascota-en-obra-de-arte|retrato-mascota-acrilico-vs-digital|cuanto-cuesta-un-cuadro-de-tu-mascota|regalos-para-amantes-de-mascotas).md",
       "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
     },
     {
@@ -100,6 +100,22 @@
     }
   ],
   "redirects": [
+    { "source": "/ig", "destination": "/?utm_source=ig&utm_medium=social&utm_campaign=bio", "permanent": false },
+    { "source": "/ig/", "destination": "/?utm_source=ig&utm_medium=social&utm_campaign=bio", "permanent": false },
+    { "source": "/historias", "destination": "/?utm_source=ig&utm_medium=social&utm_campaign=historias", "permanent": false },
+    { "source": "/historias/", "destination": "/?utm_source=ig&utm_medium=social&utm_campaign=historias", "permanent": false },
+    { "source": "/wa", "destination": "/?utm_source=whatsapp&utm_medium=social&utm_campaign=perfil", "permanent": false },
+    { "source": "/wa/", "destination": "/?utm_source=whatsapp&utm_medium=social&utm_campaign=perfil", "permanent": false },
+    { "source": "/chat", "destination": "/?utm_source=whatsapp&utm_medium=social&utm_campaign=chat", "permanent": false },
+    { "source": "/chat/", "destination": "/?utm_source=whatsapp&utm_medium=social&utm_campaign=chat", "permanent": false },
+    { "source": "/tiktok", "destination": "/?utm_source=tiktok&utm_medium=social&utm_campaign=bio", "permanent": false },
+    { "source": "/tiktok/", "destination": "/?utm_source=tiktok&utm_medium=social&utm_campaign=bio", "permanent": false },
+    { "source": "/fb", "destination": "/?utm_source=facebook&utm_medium=social&utm_campaign=perfil", "permanent": false },
+    { "source": "/fb/", "destination": "/?utm_source=facebook&utm_medium=social&utm_campaign=perfil", "permanent": false },
+    { "source": "/yt", "destination": "/?utm_source=youtube&utm_medium=social&utm_campaign=canal", "permanent": false },
+    { "source": "/yt/", "destination": "/?utm_source=youtube&utm_medium=social&utm_campaign=canal", "permanent": false },
+    { "source": "/google", "destination": "/?utm_source=google&utm_medium=organic&utm_campaign=perfil-empresa", "permanent": false },
+    { "source": "/google/", "destination": "/?utm_source=google&utm_medium=organic&utm_campaign=perfil-empresa", "permanent": false },
     {
       "source": "/retratos-mascotas-colombia",
       "destination": "/retratos-de-mascotas/",

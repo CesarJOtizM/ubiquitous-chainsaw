@@ -35,13 +35,13 @@ En el lienzo el acrílico va sobre tela. En la base, el retrato va sobre metacri
 
 La foto tiene que mostrar los ojos, el hocico y la forma de las orejas, con luz de día y sin flash directo a los ojos. Si el perro sale lejos o la toma está borrosa, no alcanzo el pelaje ni la expresión. Acércate. Si en la primera se pierde la cara, manda una segunda.
 
-Si van dos perros, necesito la cara de cada uno. No hace falta que salgan juntos: uno las tomas. Así están Mia y Azul en una base, y los dos perros de Fionita en otra. En la de Fionita, uno lleva alas de ángel.
+Si van dos perros, necesito la cara de cada uno. No hace falta que salgan juntos: uno las tomas. Así están Mia y Azul en una base, y los dos perros de Fionita en otra. En la de Fionita, uno lleva alas de ángel. Si el tuyo ya no está, te cuento cómo lo trabajo en [cuadros de mascotas fallecidas](/retrato-mascota-fallecida/).
 
 La guía de la foto, con ejemplos de qué evitar, está en [qué foto necesito para pintar a mi mascota](/blog/como-elegir-la-mejor-foto-mascota/).
 
 ## ¿Cuánto cuesta el retrato de un perro y cuánto tarda?
 
-Precios de 1 perro, en pesos colombianos. Una mascota adicional en el cuadro suma entre {extra-canvas-min} y {extra-canvas-max}, según el tamaño.
+Precios de 1 perro, en pesos colombianos. Una mascota adicional en el cuadro suma entre {extra-canvas-min} y {extra-canvas-max}, según el tamaño. Qué hace subir el precio y qué incluye lo explico en [cuánto cuesta un cuadro de tu mascota](/blog/cuanto-cuesta-un-cuadro-de-tu-mascota/).
 
 - Lienzo 12×18 cm: {canvas-12x18}
 - Lienzo 20×25 cm: {canvas-20x25}
@@ -52,6 +52,6 @@ Precios de 1 perro, en pesos colombianos. Una mascota adicional en el cuadro sum
 - Base 12×18 cm: {base-12x18}, con llavero corazón
 - Funda de celular con el perro: {case-pet}
 
-El plazo es de 15 a 20 días hábiles y corre cuando apruebas el boceto. Te mando el boceto por WhatsApp en menos de 48 horas y los cambios de ese boceto no se cobran. Pagas el 50% para empezar y el 50% al terminar. El envío lo pagas a la transportadora cuando llega a tu casa.
+El plazo es de 15 a 20 días hábiles y corre desde el primer abono. Te mando el boceto por WhatsApp en menos de 48 horas y los cambios de ese boceto no se cobran. Pagas el 50% para empezar y el 50% al terminar. El envío lo pagas a la transportadora cuando llega a tu casa.
 
 Para encargarlo, me escribes al +57 301 658 4401 con la foto y el tamaño. La página del servicio es [cuadros de perros personalizados](/retratos-perros/). Si el tuyo es un gato, el proceso y las fotos están en [cómo pinto el retrato de tu gato](/blog/como-pinto-el-retrato-de-tu-gato/).

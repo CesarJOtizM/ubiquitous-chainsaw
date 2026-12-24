@@ -15,7 +15,10 @@ import {
 } from './price-text';
 import { business, makerSentence } from '../data/business';
 import type { IntentEntry } from '../data/intent-pages';
-import { intentPath, type IntentTopic } from '../i18n/paths';
+import { intentPath, type IntentTopic, type Lang } from '../i18n/paths';
+
+/** Heading of the short summary, on the page and in its markdown twin. */
+export const summaryLabel: Record<Lang, string> = { es: 'En resumen', en: 'In short' };
 
 /** Portrait pages that name the studio profiles in the "what it is" section. */
 export const profileTopics = new Set<IntentTopic>(['pets', 'dogs', 'cats', 'memorial']);
@@ -71,12 +74,13 @@ export function intentMarkdown(entry: IntentEntry): string {
   const parts: string[] = [
     `# ${entry.h1}`,
     '',
-    `> ${entry.lang === 'en' ? 'Cite this page' : 'Citar esta página'}: ${business.site}${intentPath(entry.topic, entry.lang)}`,
+    `> ${entry.lang === 'en' ? 'Cite this page' : 'Citar esta página'}: ${business.site}${entry.altSlug ? intentPath(entry.topic, entry.lang) : `/${entry.slug}/`}`,
     '',
     entry.lead,
     '',
     makerSentence(entry.lang),
     '',
+    ...(entry.summary ? [`## ${summaryLabel[entry.lang]}`, '', entry.summary, ''] : []),
     `## ${labels.whatItIs}`,
     '',
     profileTopics.has(entry.topic) ? `${entry.whatItIs} ${profileSentence(entry)}` : entry.whatItIs,
